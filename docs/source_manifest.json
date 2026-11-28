@@ -1,0 +1,174 @@
+[
+  {
+    "repo": "r",
+    "path": "notebooks/r_v1.ipynb",
+    "source_name": "r_v1.ipynb",
+    "source_id": "1b5xp3hI3Tb7RFjMRn5Sz5-TZlBTpWXcS",
+    "modified": "2026-11-27T03:00:42.754Z",
+    "source_sha256": "9f7d67f8e74d85a7fd4aa4b2e2cea8a0456d3d48f79cd49f6effefcbae7bc167",
+    "published_sha256": "fb0c8e576a8069263b328bf9cf9f42e2e6476a9bfc50cd1f66200edf84247b4c",
+    "outputs_removed": true,
+    "adapted_for_portfolio": true
+  },
+  {
+    "repo": "r",
+    "path": "notebooks/r_converge.ipynb",
+    "source_name": "r_converge",
+    "source_id": "1yUD2IEGfxc5cOp-XgrM5tSsMt1uQ7Cd4",
+    "modified": "2026-11-26T13:03:45.996Z",
+    "source_sha256": "525a77dd8674d1ceec5f733a9524c388da8b28a71c97ebded9b0c393694d91c6",
+    "published_sha256": "ef71883ca5ef554a43a19212572607d99fb4b80992664d404299671583dfca43",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "notebooks/mem_cruzada_v3_2.ipynb",
+    "source_name": "mem_cruzada_r(xgboostr2)_v3_2.ipynb",
+    "source_id": "1UbVQLjVC0xpPeTNhW2nhQ7b7gmHVAUBA",
+    "modified": "2026-11-24T17:59:52.672Z",
+    "source_sha256": "e147c60aba05330a06711a55a563f930933e0dc295e7e98b2495c117d600a34d",
+    "published_sha256": "75311309f4ded5a82efb36e53939e3137ca3f45756e888375454f11e48891e80",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "notebooks/variables_MI_v3_1.ipynb",
+    "source_name": "variables_r(xgboostr2)_v3_1.ipynb",
+    "source_id": "1J5kBGySBZnf26GTjeN6rfJSbEE_yBaPc",
+    "modified": "2026-11-22T02:05:47.876Z",
+    "source_sha256": "0c0392042ce9cf5daf1026bf9ab6c8e6664f0bc0897558389cc91ccfc9541bc5",
+    "published_sha256": "4f15229f33157d232c70fdc9b29e525f6ef95393d72a29a41f320ec05706a212",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "notebooks/direccion_complemento.ipynb",
+    "source_name": "r(xgboostr2)complemento.ipynb",
+    "source_id": "15WIdm9hffFCAheeVhFKyDD2uwoW_VnCq",
+    "modified": "2026-11-18T00:46:03.089Z",
+    "source_sha256": "d0710f383315b6d7f64519fd80346d9544bc555ccfcee8295c941b6aac45e4ed",
+    "published_sha256": "609ecaab459643630b7d3477362c0054d38a8940b3220125c894d38687072474",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "data_pipeline/BTC_1s_2023_2026.ipynb",
+    "source_name": "BTC_1s_2023_2026.ipynb",
+    "source_id": "1hpiQPHnbC1ylRrj7J0M8uoce1ntafnvO",
+    "modified": "2026-11-27T00:59:13.880Z",
+    "source_sha256": "c600441dcbba4c853f8c320e4424f0c7542924808c8e88f9d25f6f9506cf0d14",
+    "published_sha256": "52f874426122ac708d83b12a54c973f372b2d3351a4ed489d3b90b4549c7690a",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "data_pipeline/merge.ipynb",
+    "source_name": "merge.ipynb",
+    "source_id": "1F173o65T6P3ZL1VRyVJhqBPb_-804mbE",
+    "modified": "2026-11-26T21:35:08.967Z",
+    "source_sha256": "aebfeb29f0e979b75c2ba4ef42699a9f94cafb3d487af15e92fcf28e29315a7c",
+    "published_sha256": "da812458ab88e0b839a6375027ae126e433331b7b6ce1bc7797786b8377918c0",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/01_Preparacion_general.ipynb",
+    "source_name": "01_Preparacion_general.ipynb",
+    "source_id": "1FyNah1kbqlg2feWd0GCjSr5QY5zj-SVa",
+    "modified": "2026-11-27T21:02:45.539Z",
+    "source_sha256": "49aae8a82aa28acd78cbc65e3e1b795416746a017ac5e3be4b43ee1423ee2575",
+    "published_sha256": "b80a8ed9d167b45fd0ff6f2fbc0af34332d8b5c5d3c3ebe478dc089a37de3687",
+    "outputs_removed": true,
+    "adapted_for_portfolio": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/03_General_resultados.ipynb",
+    "source_name": "03_General_resultados.ipynb",
+    "source_id": "19dHGo-mjBb9G84WBhgkmDYO2d4Sh18sI",
+    "modified": "2026-11-27T21:02:51.068Z",
+    "source_sha256": "b8c84180d405832ffce05fc146896fef8b81944f5fc8b274143adb388b824e50",
+    "published_sha256": "37cf9971a8617fcfe3b149c8c236accddd22c5141cc171d9d80ec79a20d35ad2",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/02_close.ipynb",
+    "source_name": "02_close.ipynb",
+    "source_id": "1XDl71S_8f2iwByMX9fQ3q06j8eG0qiUt",
+    "modified": "2026-11-28T01:06:11.821Z",
+    "source_sha256": "69a8628c867ca036abae5d7eca11a2a8577ccf2cd2d5b5f00f4bafb0d231e752",
+    "published_sha256": "76f10c9862335a5d597378364b42d06bb503150dc6c50f26e83671a8a2da4782",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/02_taker_buy_base.ipynb",
+    "source_name": "02_taker_buy_base.ipynb",
+    "source_id": "1Q4jeI3XixT_hPNirfJErF9Oy6sMk1PzT",
+    "modified": "2026-11-27T21:29:09.100Z",
+    "source_sha256": "24fa30299819309e87bf4875d536fa6633d58530a25e5cb01dd5053c830e5dd3",
+    "published_sha256": "99f630411e13e3a29ad785262160c53d9d10ad60e442035de44f02f9aa66d98f",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/00_LEEME.md",
+    "source_name": "00_LEEME.md",
+    "source_id": "1_385e4Wq5xUJBDPD_eS1McLiGrEroQdK",
+    "modified": "2026-11-27T21:02:55.486Z",
+    "source_sha256": "fd48ea22e4e1075b5cfadba237c295b71f69d416a8ea0789b811574603ea5eb0",
+    "published_sha256": "fd48ea22e4e1075b5cfadba237c295b71f69d416a8ea0789b811574603ea5eb0",
+    "outputs_removed": false
+  },
+  {
+    "repo": "r",
+    "path": "eda/02_volume_quote.ipynb",
+    "source_name": "02_volume_quote.ipynb",
+    "source_id": "1XKqIXVuG7UEtZsX7hUWg7oENfoJPovKE",
+    "modified": "2026-11-27T21:02:27.047Z",
+    "source_sha256": "47b451a1d78a998ecf457243b087258bb08d1906e8fe00b21b9395f75ddaf3b9",
+    "published_sha256": "a79a165fd7b53f3151bf3d99416d28cb9a61647f8b9dc185d2fbdb263a86c675",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/02_volume_base.ipynb",
+    "source_name": "02_volume_base.ipynb",
+    "source_id": "1aTwlc0tThY26MqX_MGGEe0r-Y9x8_SvY",
+    "modified": "2026-11-27T21:02:21.161Z",
+    "source_sha256": "70e9ac2f6d8d4077449239b1c5fcc67ab0c23db17f127c92d5119f14f6ab561d",
+    "published_sha256": "51bb35bf0db919f7c78151b735ff28435a165e84e847c75c6b52c8cfa763891b",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/02_trade_count.ipynb",
+    "source_name": "02_trade_count.ipynb",
+    "source_id": "199EmvW4Fh82BbxVCYaRtuG5HEXJNVP34",
+    "modified": "2026-11-27T21:02:13.632Z",
+    "source_sha256": "fef6ef9579a639f177a325dc51eebbb75c8489816bd3f8d8dafc73488021654f",
+    "published_sha256": "eada0a5d28a33b205b0224da98d74ce46c4e426ff0894d940311d665f023e7c8",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/02_taker_sell_base.ipynb",
+    "source_name": "02_taker_sell_base.ipynb",
+    "source_id": "1bTjGb-vm2bHkpUrW2NQaFKo8HzsORn7R",
+    "modified": "2026-11-27T21:01:55.249Z",
+    "source_sha256": "5cb7d0d01ef31f6bf32ee897cf01d0abe93b292c2a98cbf7ec091a99e54b27c7",
+    "published_sha256": "51ffdec8915f1826c272b738ea990f9afedc1a18a5d9ceb5d87c07d646ea9dae",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r",
+    "path": "eda/00_motor_eda_v2.py",
+    "source_name": "00_motor_eda_v2.py",
+    "source_id": "18tpOCB2l98dzxNghkwqt1ldGBx6k6pN7",
+    "modified": "2026-11-27T21:01:36.294Z",
+    "source_sha256": "db3fe0cb6436c14ec3240caf43f5fd7e3b3a8d726c2b6c2bfa03d64ead8842de",
+    "published_sha256": "db3fe0cb6436c14ec3240caf43f5fd7e3b3a8d726c2b6c2bfa03d64ead8842de",
+    "outputs_removed": false
+  }
+]

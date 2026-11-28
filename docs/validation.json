@@ -1,0 +1,134 @@
+{
+  "review_date": "2026-11-27",
+  "scope": "default branch files and imported notebook snapshots",
+  "method": "JSON format and Python AST parsing; standard one-line notebook magics excluded from AST",
+  "full_dataset_execution": false,
+  "files": [
+    {
+      "repo": "r",
+      "path": "data_pipeline/BTC_1s_2023_2026.ipynb",
+      "checked": 4,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "data_pipeline/merge.ipynb",
+      "checked": 4,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "direccion_btc_v1/direccion_btc.ipynb",
+      "checked": 17,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/00_motor_eda_backup_db3fe0cb6436.py",
+      "checked": 1,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/00_motor_eda_v2.py",
+      "checked": 1,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/01_Preparacion_general.ipynb",
+      "checked": 5,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/02_close.ipynb",
+      "checked": 13,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/02_taker_buy_base.ipynb",
+      "checked": 5,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/02_taker_sell_base.ipynb",
+      "checked": 5,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/02_trade_count.ipynb",
+      "checked": 6,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/02_volume_base.ipynb",
+      "checked": 5,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/02_volume_quote.ipynb",
+      "checked": 5,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "eda/03_General_resultados.ipynb",
+      "checked": 3,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "notebooks/direccion_complemento.ipynb",
+      "checked": 18,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "notebooks/mem_cruzada_v3_2.ipynb",
+      "checked": 39,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "notebooks/r_converge.ipynb",
+      "checked": 15,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "notebooks/r_v1.ipynb",
+      "checked": 18,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r",
+      "path": "notebooks/variables_MI_v3_1.ipynb",
+      "checked": 36,
+      "skipped": [],
+      "errors": []
+    }
+  ]
+}
