@@ -1,0 +1,8 @@
+variante,configuracion,problema,horizonte_s,casos_test,dias_test,f1_test,ba_test,seleccion
+expertos,expertos_a,binario,600,4316,30,0.530505,0.530579,calibracion
+kronos,Kronos_b,binario,600,4316,30,0.524532,0.525492,calibracion
+futuros,futuros_b,binario,600,4316,30,0.525271,0.525403,calibracion
+lightgbm,LightGBM_b,binario,600,4316,30,0.521257,0.522400,calibracion
+bayes_dinamico,Bayes_a,binario,600,4316,30,0.520060,0.521601,calibracion
+lstm_fourier,Fourier_3d,binario,600,4316,30,0.515292,0.518895,calibracion
+lstm_informacional,informacional_3d,binario,600,4316,30,0.513388,0.518230,calibracion

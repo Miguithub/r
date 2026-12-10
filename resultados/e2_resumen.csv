@@ -1,0 +1,5 @@
+estadistico,modelo,problema,horizonte_min,particion,filas,f1,ba
+mediana,LSTM,3_clases,10,test,120,0.348590,0.352939
+maximo_f1,LSTM,3_clases,10,test,120,0.417072,
+maximo_ba,LSTM,3_clases,10,test,120,,0.455870
+referencia,persistencia,3_clases,10,test,,0.393712,0.393712

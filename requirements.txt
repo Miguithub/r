@@ -1,20 +1,21 @@
-# Dependency inventory; use the selected notebook setup cell for its exact environment.
-# Optional model families may require only a subset. No single environment lock is claimed.
-arch
-duckdb
-google-api-python-client
-google-auth
-ipython
-matplotlib
-numpy
-pandas
-psutil
-pyarrow
-PyWavelets
-scikit-learn
-scipy
-sortedcontainers
-statsmodels
-torch
-umap-learn
-xgboost
+# Versiones fijadas: registro de entorno de Colab del usuario (entorno.json, nov-2026).
+# El resto de las librerías queda con versión mínima. Para congelar el entorno de una corrida
+# nueva, ejecutar al final del notebook:  !pip freeze > requirements-lock.txt
+numpy==2.4.6
+pandas==2.2.3
+pyarrow==23.0.1
+scipy==1.16.3
+statsmodels==0.15.0
+duckdb==1.3.2
+matplotlib==3.10.0
+arch>=7.0
+scikit-learn>=1.5
+xgboost>=2.1
+lightgbm>=4.3
+torch>=2.4
+PyWavelets>=1.6
+umap-learn>=0.5
+sortedcontainers>=2.4
+psutil>=5.9
+google-api-python-client>=2.0
+google-auth>=2.0
