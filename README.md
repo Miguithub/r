@@ -108,6 +108,13 @@ El protocolo de confirmación (horizontes de 600/900/1800 s, binario y 3 clases,
 3. Para el EDA, ejecutar `eda/01_Preparacion_general.ipynb`, luego los seis `02_*.ipynb` y por último `03_General_resultados.ipynb`.
 4. Para los experimentos, abrir el notebook elegido, revisar el panel de configuración (fuente, horizonte, target, switches) y ejecutar en orden.
 
+## Ramas
+
+| Rama | Contenido |
+|---|---|
+| `main` | Datos, EDA, campañas E1–E4 y resultados |
+| `bs-oct2026` | Experimentos de octubre de 2026 (`r_v2`–`r_v4`): movimiento frente a dirección |
+
 ## Límites
 
 - El test de noviembre de 2026 ya fue consultado en E3, así que se reserva un bloque posterior intacto para la confirmación final.
