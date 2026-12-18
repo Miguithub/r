@@ -1,19 +1,19 @@
-# BTC direction (alta frecuencia): datos auditados, volatilidad y clasificadores
+# BTC direction (high frequency): audited data, volatility, and classifiers
 
 > EN: Research line on BTCUSDT direction forecasting from 113M audited one-second prices: data contracts, EDA, mutual information, LSTM/attention/memory models and a 7-family comparison (LightGBM, Bayesian, mixture of experts, Kronos, futures) under strict temporal splits.
 
-Línea de investigación sobre la dirección del precio de Bitcoin a 10, 15 y 30 minutos. Empieza con una base de datos de 1 s auditada y contratos de causalidad, sigue con el diagnóstico de volatilidad e información mutua, y termina en campañas de modelos comparadas contra baselines fuertes con particiones temporales separadas.
+Research on Bitcoin price direction at 10-, 15-, and 30-minute horizons. The workflow starts with audited 1-second data and point-in-time data contracts, then examines volatility and mutual information before comparing models against strong baselines on separate chronological splits.
 
-**Pregunta:** ¿hay señal para anticipar si BTC sube o baja en 10, 15 y 30 minutos, evaluando sin fuga de información y contra baselines fuertes?
+**Question:** Is there enough signal to predict whether BTC will rise or fall over the next 10, 15, or 30 minutes, using leakage controls and strong baselines?
 
-## Resultados clave
+## Key results
 
-| Etapa | Tarea | Resultado | Comparador |
+| Stage | Task | Result | Comparator |
 |---|---|---|---|
-| Datos (dic-2026) | Auditoría de BTCUSDT a 1 s | 113.184.000 filas; 0 saltos ≠ 1 s; 0 OHLC inválidos; 0 discrepancias compra + venta = total | Hash SHA-256 fijado |
-| Movimiento vs signo (oct-2026) | Clasificación a 5 min | BA 0,623 para **salir del neutral**, contra 0,524 para el **signo** | Mismo diseño |
-| E2 neuronal (dic-2026) | 3 clases, 10 min, test | Mediana LSTM: F1 0,349 / BA 0,353 (120 configuraciones) | Persistencia: 0,394 |
-| E3 (dic-2026) | Signo binario a 600 s, test nov-2026 (4.316 casos, 30 días) | Siete familias con BA 0,518–0,531; la mejor es la mezcla de expertos (F1 0,5305 / BA 0,5306) | Selección y umbral elegidos solo con calibración |
+| Data (Dec 2026) | Audit of 1-second BTCUSDT | 113,184,000 rows, zero intervals ≠ 1 s, zero invalid OHLC rows, and zero mismatches between buy plus sell volume and total volume | Fixed SHA-256 hash |
+| Movement vs. sign (Oct 2026) | 5-minute classification | BA of 0.623 for **leaving the neutral class**, compared with 0.524 for **direction** | Same design |
+| Neural E2 (Dec 2026) | 3 classes, 10-minute horizon, test set | Median LSTM: F1 0.349 / BA 0.353 (120 configurations) | Persistence: 0.394 |
+| E3 (Dec 2026) | Binary direction at 600 s, Nov 2026 test set (4,316 cases, 30 days) | Seven families with BA from 0.518 to 0.531. Mixture of experts performs best (F1 0.5305 / BA 0.5306) | Selection and threshold determined using calibration only |
 
 ```mermaid
 xychart-beta
@@ -23,101 +23,101 @@ xychart-beta
     bar [0.5306, 0.5255, 0.5254, 0.5224, 0.5216, 0.5189, 0.5182]
 ```
 
-**Lectura:**
-- Predecir que habrá un movimiento es bastante más fácil que predecir hacia dónde va.
-- La LSTM mediana no supera a la persistencia en 3 clases a 10 minutos.
-- En binario a 600 s, siete familias muy distintas convergen a una señal débil pero consistente, en torno a BA 0,52–0,53.
+**Interpretation:**
+- Predicting whether a move will occur is substantially easier than predicting its direction.
+- The median LSTM falls below persistence on the 3-class, 10-minute task.
+- On the binary 600-second task, seven distinct model families converge on a weak but consistent signal, with BA around 0.52–0.53.
 
-**Resultado:** hay una señal débil pero estable (BA 0,52–0,53, donde el azar es 0,50) y replicada en siete familias de modelos. Próximo paso: confirmarla en un bloque temporal posterior intacto ([diseño E4](docs/E4_diseno.md)).
+**Result:** A weak signal appears across seven model families in the E3 test period (BA 0.52–0.53, with 0.50 at chance level). The next step is to confirm it on a later, untouched time block ([E4 design](docs/E4_diseno.md)).
 
 **Stack:** Python · PyTorch · LightGBM · XGBoost · DuckDB · PyArrow · statsmodels · arch · scikit-learn · Kronos-mini (Hugging Face)
 
-## Datos
+## Data
 
-| Campo | Valor |
+| Field | Value |
 |---|---|
-| Fuente | Binance spot BTCUSDT, 1 s, UTC, abr-2023 → oct-2026 |
-| Tamaño | 113.184.000 filas · 5,49 GB · SHA-256 `b7a6a9c9…5823be7` |
-| Contrato | `available_at_utc` para toda señal y unión; barras de 10 y 15 s cerradas (43 meses × 2 frecuencias = 86 Parquet con manifiesto) |
-| Flujo | 8.759.015 filas con volumen quote cero, tratadas con máscara de disponibilidad (sin dividir por cero) |
-| E3 | Test de noviembre de 2026 a partir de una descarga posterior al dataset rector |
+| Source | Binance spot BTCUSDT, 1 s, UTC, Apr 2023 → Oct 2026 |
+| Size | 113,184,000 rows · 5.49 GB · SHA-256 `b7a6a9c9…5823be7` |
+| Contract | `available_at_utc` for every signal and join, with closed 10- and 15-second bars (43 months × 2 frequencies = 86 Parquet files with a manifest) |
+| Flow | 8,759,015 rows with zero quote volume, handled with an availability mask to avoid dividing by zero |
+| E3 | November 2026 test set from a download made after the reference dataset was compiled |
 
-## Punto de partida: volatilidad base
+## Starting point: baseline volatility
 
-El [análisis preexperimental](docs/volatilidad_base/README.md) (1-dic-2026) muestra lo siguiente:
-- 45 % de ceros y curtosis de 727 a 1 s, que bajan a 18 % y 99 a 10 s;
-- persistencia GARCH mensual ≈ 1;
-- 27 regímenes de varianza.
+The [pre-experimental analysis](docs/volatilidad_base/README.md) (Dec 1, 2026) reports:
+- 45% zero returns and kurtosis of 727 at 1 s, falling to 18% and 99 at 10 s;
+- monthly GARCH persistence ≈ 1;
+- 27 variance regimes.
 
-De ahí salen tres decisiones: trabajar con barras de 10 s, usar persistencia, EWMA y HAR como baselines, y hacer bootstrap por días.
+These results informed three design decisions: use 10-second bars, benchmark against persistence, EWMA, and HAR, and bootstrap by day.
 
-## Proceso: cómo evolucionó la pregunta
+## Workflow: how the research question evolved
 
-| Fecha (edición) | Etapa | Qué se aprendió |
+| Date (revision) | Stage | Finding |
 |---|---|---|
-| 14–16 oct 2026 | **BS, movimiento y dirección** (`r_v2`→`r_v4`): ordinal de 5 clases, reglas de decisión, binario y movimiento | La magnitud se predice mejor que el signo, lo que motiva separar P(movimiento) y P(subida \| movimiento) (formulación *hurdle*) |
-| 16–24 nov 2026 | **Cuatro líneas calibradas** (memoria cruzada, hurdle clásico, hurdle histórico y *quantile gate*; 540 filas por semillas) y **convergencias** (3.276 filas de baselines: mayoría, frecuencia móvil y persistencia, de 5 a 3.600 s) | Primera batería sistemática de baselines por horizonte |
-| 22 nov 2026 | **Información mutua** (`variables_MI_v3_1`): 2.400 filas de screening, 3 folds | Las features que más aparecen en el top 5 son distancia, r, `ewma_6`, `r_min`, retorno k1 y rango. Son candidatas a ablación, no selección final |
-| 27 nov 2026 | **E1 multihorizonte** (`r_v1`) y EDA modular por variable | Pipeline de 1 s con DuckDB y escritura incremental |
-| 1 dic 2026 | Auditoría del dataset y **volatilidad base** | Contrato de datos y frecuencia de trabajo |
-| 4–7 dic 2026 | **E1/E2 neuronal**: 1.490 filas, 1.304 de ellas LSTM; 3 clases a 10 y 15 min; purga y orígenes múltiplos del horizonte | Test a 10 min: la mediana de las redes queda por debajo de persistencia, lo que indica que atención, multiescala y FiLM deben justificarse con ablaciones |
-| 8 dic 2026 | **E3**: 14 configuraciones de 7 variantes, binario a 600 s | Señal débil y estable entre familias (tabla de abajo) |
-| 9 dic 2026 | **E4M / E4MC**: contrato final, ingeniería de features por checkpoints y arquitectura multifamilia | Protocolo de confirmación en datos no consultados |
+| Oct 14–16, 2026 | **BS, movement, and direction** (`r_v2`→`r_v4`): 5-class ordinal models, decision rules, binary classification, and movement detection | Magnitude is easier to predict than direction, motivating separate estimates of P(movement) and P(up \| movement) (the *hurdle* formulation) |
+| Nov 16–24, 2026 | **Four calibrated approaches** (cross-memory, classical hurdle, historical hurdle, and *quantile gate*, with 540 rows across seeds) and **convergence studies** (3,276 baseline rows for majority class, rolling frequency, and persistence at horizons from 5 to 3,600 s) | First systematic set of baselines by horizon |
+| Nov 22, 2026 | **Mutual information** (`variables_MI_v3_1`): 2,400 screening rows, 3 folds | The features most often in the top five are distance, r, `ewma_6`, `r_min`, k1 return, and range. They are candidates for ablation. |
+| Nov 27, 2026 | **Multi-horizon E1** (`r_v1`) and modular EDA by variable | 1-second pipeline with DuckDB and incremental writes |
+| Dec 1, 2026 | Dataset audit and **baseline volatility** | Data contract and working frequency |
+| Dec 4–7, 2026 | **Neural E1/E2**: 1,490 rows, including 1,304 LSTM rows, 3 classes at 10 and 15 minutes, purging, and forecast origins spaced at multiples of the horizon | On the 10-minute test, median neural model performance is below persistence, motivating ablations for attention, multiscale features, and FiLM |
+| Dec 8, 2026 | **E3**: 14 configurations of seven variants, binary at 600 s | Weak, consistent signal across model families (table below) |
+| Dec 9, 2026 | **E4M / E4MC**: final contract, checkpointed feature engineering, and architecture spanning multiple model families | Confirmation protocol on unseen data |
 
-### E3: siete familias, una misma partición temporal
+### E3: seven model families on the same chronological split
 
-Train ene-2025 → jun-2026 · selección jul–ago · calibración del umbral sep–oct · test nov-2026. Orígenes cada 10 minutos, purga en las fronteras, imputación, winsorización y escalado ajustados solo en train.
+Training: Jan 2025 → Jun 2026 · selection: Jul–Aug · threshold calibration: Sep–Oct · test: Nov 2026. Forecast origins occur every 10 minutes, with purging at split boundaries. Imputation, winsorization, and scaling are fitted on training data only.
 
-| Variante | Qué es | F1 | BA |
+| Variant | Description | F1 | BA |
 |---|---|---:|---:|
-| Mezcla de expertos | Continuación y reversión condicionadas al momentum, con compuerta aprendida | 0,5305 | 0,5306 |
-| Kronos | Encoder Kronos-mini congelado + logística regularizada | 0,5245 | 0,5255 |
-| Futuros | LightGBM + OHLCV y flujo del perpetuo, basis y distancias entre distribuciones | 0,5253 | 0,5254 |
-| LightGBM | Precio, flujo, riesgo y volumen | 0,5213 | 0,5224 |
-| Bayes dinámico | Logística con estado *random walk* (Laplace/EKF), prequential | 0,5201 | 0,5216 |
-| LSTM Fourier | Atención con sesgo espectral y memoria de 3/30 días | 0,5153 | 0,5189 |
-| LSTM informacional | Atención con sesgos JS, overlap y distancia a contextos lejanos | 0,5134 | 0,5182 |
+| Mixture of experts | Momentum-conditioned continuation and reversal, with a learned gate | 0.5305 | 0.5306 |
+| Kronos | Frozen Kronos-mini encoder + regularized logistic regression | 0.5245 | 0.5255 |
+| Futures | LightGBM + perpetual futures OHLCV and flow, basis, and distribution distances | 0.5253 | 0.5254 |
+| LightGBM | Price, flow, risk, and volume | 0.5213 | 0.5224 |
+| Dynamic Bayesian | Logistic model with a *random walk* state (Laplace/EKF), evaluated prequentially | 0.5201 | 0.5216 |
+| Fourier LSTM | Attention with spectral bias and 3-day/30-day memory | 0.5153 | 0.5189 |
+| Information-based LSTM | Attention with JS and overlap biases and distance to remote contexts | 0.5134 | 0.5182 |
 
-El intervalo de macro F1 se obtiene por bootstrap de días (499 réplicas). Ver [`resultados/e3_comparacion.csv`](resultados/e3_comparacion.csv).
+The macro F1 interval is calculated with a day-level bootstrap (499 replicates). See [`resultados/e3_comparacion.csv`](resultados/e3_comparacion.csv).
 
-### E4: confirmación
-El protocolo de confirmación (horizontes de 600/900/1800 s, binario y 3 clases, particiones con embargo y holdout bloqueado por código, arquitecturas E4M y E4MC) está en [`docs/E4_diseno.md`](docs/E4_diseno.md).
+### E4: confirmation
+The confirmation protocol (600/900/1800 s horizons, binary and 3-class tasks, embargoed splits, a code-locked holdout, and E4M and E4MC architectures) is documented in [`docs/E4_diseno.md`](docs/E4_diseno.md).
 
-## Estructura
+## Repository structure
 
-| Carpeta o archivo | Función |
+| Folder or file | Purpose |
 |---|---|
-| `data_pipeline/` | Construcción del Parquet de 1 s 2023–2026 y merges mensuales |
-| `eda/` | EDA modular: preparación general, seis análisis por variable y consolidación |
-| `notebooks/r_v1.ipynb` | E1 multihorizonte |
-| `notebooks/r_converge.ipynb` | Experimento distribucional y convergencias |
-| `notebooks/mem_cruzada_v3_2.ipynb` | Cuatro líneas calibradas y memoria cruzada |
-| `notebooks/variables_MI_v3_1.ipynb` | Información mutua, dependencia rezagada y condicional |
-| `notebooks/direccion_complemento.ipynb` | Comparadores recurrentes, econométricos e históricos |
-| `experimentos/e1_e2/` · `experimentos/e3/` · `experimentos/e4/` | Notebooks de las campañas E1/E2, E3 (siete variantes) y E4 (ingeniería, pretests, E4M y E4MC) |
-| `direccion_btc_v1/` | Dirección a 5, 10 y 15 s y código fuente de E1/E2 (`e1_e2.py`) |
-| `results/` | Resúmenes GARCH archivados (original y Close) |
-| `resultados/` | Tablas de E2 y E3 |
-| `docs/volatilidad_base/` | Resumen del análisis preexperimental |
-| `docs/E4_diseno.md` | Protocolo de confirmación E4 |
+| `data_pipeline/` | Build the 2023–2026 1-second Parquet file and merge monthly files |
+| `eda/` | Modular EDA: general preparation, six per-variable analyses, and consolidation |
+| `notebooks/r_v1.ipynb` | Multi-horizon E1 |
+| `notebooks/r_converge.ipynb` | Distribution analysis and convergence experiments |
+| `notebooks/mem_cruzada_v3_2.ipynb` | Four calibrated approaches and cross-memory |
+| `notebooks/variables_MI_v3_1.ipynb` | Mutual information, lagged dependence, and conditional dependence |
+| `notebooks/direccion_complemento.ipynb` | Recurrent, econometric, and historical baselines |
+| `experimentos/e1_e2/` · `experimentos/e3/` · `experimentos/e4/` | Notebooks for E1/E2, E3 (seven variants), and E4 (engineering, preliminary tests, E4M, and E4MC) |
+| `direccion_btc_v1/` | Price direction at 5, 10, and 15 s and E1/E2 source code (`e1_e2.py`) |
+| `results/` | Archived GARCH summaries (Original and Close) |
+| `resultados/` | E2 and E3 tables |
+| `docs/volatilidad_base/` | Summary of the pre-experimental analysis |
+| `docs/E4_diseno.md` | E4 confirmation protocol |
 
-## Reproducir
+## Reproduction
 
-1. `pip install -r requirements.txt` (para PyTorch, usar una GPU en Colab).
-2. Preparar `BTCUSDT-1s-merged-2023-04-to-2026-10.parquet` con `data_pipeline/BTC_1s_2023_2026.ipynb` y verificar el SHA-256.
-3. Para el EDA, ejecutar `eda/01_Preparacion_general.ipynb`, luego los seis `02_*.ipynb` y por último `03_General_resultados.ipynb`.
-4. Para los experimentos, abrir el notebook elegido, revisar el panel de configuración (fuente, horizonte, target, switches) y ejecutar en orden.
+1. `pip install -r requirements.txt` (use a Colab GPU for PyTorch).
+2. Prepare `BTCUSDT-1s-merged-2023-04-to-2026-10.parquet` with `data_pipeline/BTC_1s_2023_2026.ipynb` and verify the SHA-256 hash.
+3. For EDA, run `eda/01_Preparacion_general.ipynb`, then the six `02_*.ipynb` notebooks, followed by `03_General_resultados.ipynb`.
+4. For the experiments, open the selected notebook, review its configuration (source, horizon, target, and switches), and run the cells in order. For E1/E2, also check the input and output paths in the configuration cell against your current Drive layout.
 
-## Ramas
+## Branches
 
-| Rama | Contenido |
+| Branch | Contents |
 |---|---|
-| `main` | Datos, EDA, campañas E1–E4 y resultados |
-| `bs-oct2026` | Experimentos de octubre de 2026 (`r_v2`–`r_v4`): movimiento frente a dirección |
+| `main` | Data, EDA, E1–E4 experiments, and results |
+| `bs-oct2026` | October 2026 experiments (`r_v2`–`r_v4`): movement vs. direction |
 
-## Límites
+## Limitations
 
-- El test de noviembre de 2026 ya fue consultado en E3, así que se reserva un bloque posterior intacto para la confirmación final.
-- Elegir entre 14 configuraciones introduce sesgo de selección. Los intervalos por días no lo corrigen.
-- Las cifras de cada etapa usan poblaciones, etiquetas y relojes distintos, y no forman una curva de progreso.
-- Kronos se usa como encoder congelado, sin fine-tuning. La variante de futuros no incluye funding, interés abierto ni liquidaciones.
+- The November 2026 test set has already been used in E3. A later, untouched block is reserved for final confirmation.
+- Choosing among 14 configurations introduces selection bias, which day-level intervals do not correct.
+- The stages use different populations, labels, and timing conventions, so the metrics cannot be interpreted as a single performance trend.
+- Kronos is used as a frozen encoder without fine-tuning. The futures variant does not include funding, open interest, or liquidations.
