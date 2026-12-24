@@ -1,0 +1,13 @@
+/cache/
+/entrega/
+/controles/
+/etapa_1_individuales/
+/etapa_2_dobles/
+/etapa_3_triples_y_mas/
+/walk_forward/
+/outputs/
+*.zip
+*.npz
+*.npy
+*.log
+*.lock

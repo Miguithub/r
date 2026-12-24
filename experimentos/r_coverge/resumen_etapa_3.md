@@ -1,0 +1,89 @@
+# Etapa 3
+
+81 experimentos completos. Se verificaron los seis objetivos en validación y test, sus carpetas y la unicidad de las filas. Los 30 primeros se volvieron a ajustar con tres orígenes móviles de desarrollo. El archivo de robustez da media y desvío muestral por objetivo.
+
+Pasan 23 candidatos. Se extiende EXP_0525 con cada miembro nuevo del top 15 individual.
+
+| ID | Método | Kernels | Rango medio en validación |
+|---|---|---|---:|
+| EXP_0525 | voto | foto10-ez+ksN30-en+sinKS30-ez | 4.83 |
+| EXP_0549 | voto | foto30-ez+ksN10-en+ksN30-en | 7.33 |
+| EXP_0513 | voto | foto10-ez+ksN30-en+mom30-er | 7.67 |
+| EXP_0537 | voto | foto30-cz+ksN10-en+ksN30-en | 8.83 |
+| EXP_0495 | voto | foto10-ez+foto30-cz+ksN30-en | 9.33 |
+| EXP_0498 | voto | foto10-ez+foto30-ez+ksN30-en | 9.33 |
+| EXP_0561 | voto | ksN10-en+ksN30-en+sinKS30-ez | 9.33 |
+| EXP_0567 | voto | ksN30-en+sinH10-ez+sinKS30-ez | 9.67 |
+| EXP_0552 | voto | foto30-ez+ksN30-en+sinH10-ez | 11.17 |
+| EXP_0540 | voto | foto30-cz+ksN30-en+sinH10-ez | 12.33 |
+| EXP_0564 | voto | ksN10-en+ksN30-en+sinRV30-ez | 12.33 |
+| EXP_0531 | voto | foto10-ez+ksN30-en+sinRV30-ez | 13.00 |
+| EXP_0555 | voto | foto30-ez+ksN30-en+sinKS30-ez | 13.83 |
+| EXP_0543 | voto | foto30-cz+ksN30-en+sinKS30-ez | 15.00 |
+| EXP_0510 | voto | foto10-ez+ksN30-en+ksN30-ez | 15.33 |
+| EXP_0570 | voto | ksN30-en+sinH10-ez+sinRV30-ez | 15.67 |
+| EXP_0516 | voto | foto10-ez+ksN30-en+mom30-mz | 15.83 |
+| EXP_0528 | voto | foto10-ez+ksN30-en+sinMom30-ez | 16.67 |
+| EXP_0522 | voto | foto10-ez+ksN30-en+sinH30-ez | 17.67 |
+| EXP_0573 | voto | ksN30-en+sinKS30-ez+sinRV30-ez | 17.67 |
+| EXP_0501 | voto | foto10-ez+fotoMulti-ez+ksN30-en | 18.17 |
+| EXP_0504 | voto | foto10-ez+ksN10-en+ksN30-en | 18.50 |
+| EXP_0507 | voto | foto10-ez+ksN10-ez+ksN30-en | 19.00 |
+| EXP_0519 | voto | foto10-ez+ksN30-en+sinH10-ez | 24.33 |
+| EXP_0534 | voto | foto30-cz+foto30-ez+ksN30-en | 27.00 |
+| EXP_0494 | suma | foto10-ez+foto30-cz+ksN30-en | 29.00 |
+| EXP_0546 | voto | foto30-cz+ksN30-en+sinRV30-ez | 29.50 |
+| EXP_0558 | voto | foto30-ez+ksN30-en+sinRV30-ez | 33.50 |
+| EXP_0509 | suma | foto10-ez+ksN30-en+ksN30-ez | 35.83 |
+| EXP_0508 | concat | foto10-ez+ksN30-en+ksN30-ez | 36.33 |
+| EXP_0493 | concat | foto10-ez+foto30-cz+ksN30-en | 37.83 |
+| EXP_0536 | suma | foto30-cz+ksN10-en+ksN30-en | 42.50 |
+| EXP_0548 | suma | foto30-ez+ksN10-en+ksN30-en | 43.17 |
+| EXP_0563 | suma | ksN10-en+ksN30-en+sinRV30-ez | 44.00 |
+| EXP_0496 | concat | foto10-ez+foto30-ez+ksN30-en | 44.17 |
+| EXP_0547 | concat | foto30-ez+ksN10-en+ksN30-en | 45.00 |
+| EXP_0535 | concat | foto30-cz+ksN10-en+ksN30-en | 45.33 |
+| EXP_0500 | suma | foto10-ez+fotoMulti-ez+ksN30-en | 45.83 |
+| EXP_0562 | concat | ksN10-en+ksN30-en+sinRV30-ez | 46.17 |
+| EXP_0497 | suma | foto10-ez+foto30-ez+ksN30-en | 46.33 |
+| EXP_0529 | concat | foto10-ez+ksN30-en+sinRV30-ez | 46.67 |
+| EXP_0530 | suma | foto10-ez+ksN30-en+sinRV30-ez | 46.83 |
+| EXP_0503 | suma | foto10-ez+ksN10-en+ksN30-en | 48.33 |
+| EXP_0523 | concat | foto10-ez+ksN30-en+sinKS30-ez | 49.17 |
+| EXP_0499 | concat | foto10-ez+fotoMulti-ez+ksN30-en | 49.67 |
+| EXP_0512 | suma | foto10-ez+ksN30-en+mom30-er | 49.83 |
+| EXP_0569 | suma | ksN30-en+sinH10-ez+sinRV30-ez | 49.83 |
+| EXP_0524 | suma | foto10-ez+ksN30-en+sinKS30-ez | 50.17 |
+| EXP_0511 | concat | foto10-ez+ksN30-en+mom30-er | 50.83 |
+| EXP_0539 | suma | foto30-cz+ksN30-en+sinH10-ez | 50.83 |
+| EXP_0560 | suma | ksN10-en+ksN30-en+sinKS30-ez | 51.00 |
+| EXP_0566 | suma | ksN30-en+sinH10-ez+sinKS30-ez | 51.50 |
+| EXP_0568 | concat | ksN30-en+sinH10-ez+sinRV30-ez | 52.33 |
+| EXP_0515 | suma | foto10-ez+ksN30-en+mom30-mz | 53.83 |
+| EXP_0538 | concat | foto30-cz+ksN30-en+sinH10-ez | 53.83 |
+| EXP_0550 | concat | foto30-ez+ksN30-en+sinH10-ez | 54.17 |
+| EXP_0518 | suma | foto10-ez+ksN30-en+sinH10-ez | 55.50 |
+| EXP_0551 | suma | foto30-ez+ksN30-en+sinH10-ez | 55.50 |
+| EXP_0565 | concat | ksN30-en+sinH10-ez+sinKS30-ez | 56.67 |
+| EXP_0559 | concat | ksN10-en+ksN30-en+sinKS30-ez | 57.33 |
+| EXP_0514 | concat | foto10-ez+ksN30-en+mom30-mz | 57.83 |
+| EXP_0533 | suma | foto30-cz+foto30-ez+ksN30-en | 58.00 |
+| EXP_0554 | suma | foto30-ez+ksN30-en+sinKS30-ez | 58.00 |
+| EXP_0553 | concat | foto30-ez+ksN30-en+sinKS30-ez | 58.50 |
+| EXP_0502 | concat | foto10-ez+ksN10-en+ksN30-en | 58.67 |
+| EXP_0517 | concat | foto10-ez+ksN30-en+sinH10-ez | 59.67 |
+| EXP_0520 | concat | foto10-ez+ksN30-en+sinH30-ez | 60.33 |
+| EXP_0545 | suma | foto30-cz+ksN30-en+sinRV30-ez | 60.67 |
+| EXP_0532 | concat | foto30-cz+foto30-ez+ksN30-en | 61.50 |
+| EXP_0521 | suma | foto10-ez+ksN30-en+sinH30-ez | 62.00 |
+| EXP_0571 | concat | ksN30-en+sinKS30-ez+sinRV30-ez | 62.83 |
+| EXP_0527 | suma | foto10-ez+ksN30-en+sinMom30-ez | 63.50 |
+| EXP_0556 | concat | foto30-ez+ksN30-en+sinRV30-ez | 64.00 |
+| EXP_0526 | concat | foto10-ez+ksN30-en+sinMom30-ez | 64.50 |
+| EXP_0572 | suma | ksN30-en+sinKS30-ez+sinRV30-ez | 64.67 |
+| EXP_0544 | concat | foto30-cz+ksN30-en+sinRV30-ez | 65.33 |
+| EXP_0542 | suma | foto30-cz+ksN30-en+sinKS30-ez | 65.67 |
+| EXP_0557 | suma | foto30-ez+ksN30-en+sinRV30-ez | 65.83 |
+| EXP_0541 | concat | foto30-cz+ksN30-en+sinKS30-ez | 67.17 |
+| EXP_0506 | suma | foto10-ez+ksN10-ez+ksN30-en | 75.67 |
+| EXP_0505 | concat | foto10-ez+ksN10-ez+ksN30-en | 78.50 |

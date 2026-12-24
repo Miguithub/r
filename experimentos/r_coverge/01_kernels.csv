@@ -1,0 +1,144 @@
+kernel,vector,ventana,variables,dimension,distancia,escalado
+asinh1-en,asinh1,1,asinh de 1000 veces el retorno,1,euclidea,ninguno
+volret1-en,volret1,1,retorno dividido por volatilidad realizada,1,euclidea,ninguno
+mom1-ez,mom1,1,"retorno asinh, varianza, asimetría y exceso de curtosis",4,euclidea,z
+mom1-er,mom1,1,"retorno asinh, varianza, asimetría y exceso de curtosis",4,euclidea,robusto
+mom1-cz,mom1,1,"retorno asinh, varianza, asimetría y exceso de curtosis",4,coseno,z
+mom1-mz,mom1,1,"retorno asinh, varianza, asimetría y exceso de curtosis",4,mahalanobis,z
+asim1-en,asim1,1,asimetría,1,euclidea,ninguno
+cola1-en,cola1,1,exceso de curtosis,1,euclidea,ninguno
+var1-en,var1,1,varianza de retornos por segundo,1,euclidea,ninguno
+rv1-en,rv1,1,volatilidad realizada,1,euclidea,ninguno
+rango1-ez,rango1,1,rango máximo-mínimo y cuerpo de la vela,2,euclidea,z
+volumen1-er,volumen1,1,"log de volumen base, cotizado y operaciones, fracción de segundos activos",4,euclidea,robusto
+volumen1-ez,volumen1,1,"log de volumen base, cotizado y operaciones, fracción de segundos activos",4,euclidea,z
+flujo1-er,flujo1,1,"desequilibrio taker en base y cotizada, VWAP frente al cierre",3,euclidea,robusto
+flujo1-ez,flujo1,1,"desequilibrio taker en base y cotizada, VWAP frente al cierre",3,euclidea,z
+orden1-en,orden1,1,desequilibrio taker en moneda base,1,euclidea,ninguno
+ksN1-en,ksN1,1,"KS con signo por tercil, referencia N",6,euclidea,ninguno
+ksN1-ez,ksN1,1,"KS con signo por tercil, referencia N",6,euclidea,z
+sinN1-ez,sinN1,1,KS omitiendo referencia N,12,euclidea,z
+ksH1-en,ksH1,1,"KS con signo por tercil, referencia H",6,euclidea,ninguno
+ksH1-ez,ksH1,1,"KS con signo por tercil, referencia H",6,euclidea,z
+sinH1-ez,sinH1,1,KS omitiendo referencia H,12,euclidea,z
+ksD1-en,ksD1,1,"KS con signo por tercil, referencia D",6,euclidea,ninguno
+ksD1-ez,ksD1,1,"KS con signo por tercil, referencia D",6,euclidea,z
+sinD1-ez,sinD1,1,KS omitiendo referencia D,12,euclidea,z
+ksAbs1-ez,ksAbs1,1,"KS sin signo, tres referencias",9,euclidea,z
+ks1-ez,ks1,1,"18 KS con signo frente a normal, historia y día",18,euclidea,z
+ks1-cn,ks1,1,"18 KS con signo frente a normal, historia y día",18,coseno,ninguno
+ks1-er,ks1,1,"18 KS con signo frente a normal, historia y día",18,euclidea,robusto
+ks1-mz,ks1,1,"18 KS con signo frente a normal, historia y día",18,mahalanobis,z
+foto1-ez,foto1,1,"momentos, RV y KS",23,euclidea,z
+foto1-cz,foto1,1,"momentos, RV y KS",23,coseno,z
+sinKS1-ez,sinKS1,1,ablación sinKS,5,euclidea,z
+sinMom1-ez,sinMom1,1,ablación sinMom,19,euclidea,z
+sinRV1-ez,sinRV1,1,ablación sinRV,22,euclidea,z
+asinh10-en,asinh10,10,asinh de 1000 veces el retorno,1,euclidea,ninguno
+volret10-en,volret10,10,retorno dividido por volatilidad realizada,1,euclidea,ninguno
+mom10-ez,mom10,10,"retorno asinh, varianza, asimetría y exceso de curtosis",4,euclidea,z
+mom10-er,mom10,10,"retorno asinh, varianza, asimetría y exceso de curtosis",4,euclidea,robusto
+mom10-cz,mom10,10,"retorno asinh, varianza, asimetría y exceso de curtosis",4,coseno,z
+mom10-mz,mom10,10,"retorno asinh, varianza, asimetría y exceso de curtosis",4,mahalanobis,z
+asim10-en,asim10,10,asimetría,1,euclidea,ninguno
+cola10-en,cola10,10,exceso de curtosis,1,euclidea,ninguno
+var10-en,var10,10,varianza de retornos por segundo,1,euclidea,ninguno
+rv10-en,rv10,10,volatilidad realizada,1,euclidea,ninguno
+rango10-ez,rango10,10,rango máximo-mínimo y cuerpo de la vela,2,euclidea,z
+volumen10-er,volumen10,10,"log de volumen base, cotizado y operaciones, fracción de segundos activos",4,euclidea,robusto
+volumen10-ez,volumen10,10,"log de volumen base, cotizado y operaciones, fracción de segundos activos",4,euclidea,z
+flujo10-er,flujo10,10,"desequilibrio taker en base y cotizada, VWAP frente al cierre",3,euclidea,robusto
+flujo10-ez,flujo10,10,"desequilibrio taker en base y cotizada, VWAP frente al cierre",3,euclidea,z
+orden10-en,orden10,10,desequilibrio taker en moneda base,1,euclidea,ninguno
+ksN10-en,ksN10,10,"KS con signo por tercil, referencia N",6,euclidea,ninguno
+ksN10-ez,ksN10,10,"KS con signo por tercil, referencia N",6,euclidea,z
+sinN10-ez,sinN10,10,KS omitiendo referencia N,12,euclidea,z
+ksH10-en,ksH10,10,"KS con signo por tercil, referencia H",6,euclidea,ninguno
+ksH10-ez,ksH10,10,"KS con signo por tercil, referencia H",6,euclidea,z
+sinH10-ez,sinH10,10,KS omitiendo referencia H,12,euclidea,z
+ksD10-en,ksD10,10,"KS con signo por tercil, referencia D",6,euclidea,ninguno
+ksD10-ez,ksD10,10,"KS con signo por tercil, referencia D",6,euclidea,z
+sinD10-ez,sinD10,10,KS omitiendo referencia D,12,euclidea,z
+ksAbs10-ez,ksAbs10,10,"KS sin signo, tres referencias",9,euclidea,z
+ks10-ez,ks10,10,"18 KS con signo frente a normal, historia y día",18,euclidea,z
+ks10-cn,ks10,10,"18 KS con signo frente a normal, historia y día",18,coseno,ninguno
+ks10-er,ks10,10,"18 KS con signo frente a normal, historia y día",18,euclidea,robusto
+ks10-mz,ks10,10,"18 KS con signo frente a normal, historia y día",18,mahalanobis,z
+foto10-ez,foto10,10,"momentos, RV y KS",23,euclidea,z
+foto10-cz,foto10,10,"momentos, RV y KS",23,coseno,z
+sinKS10-ez,sinKS10,10,ablación sinKS,5,euclidea,z
+sinMom10-ez,sinMom10,10,ablación sinMom,19,euclidea,z
+sinRV10-ez,sinRV10,10,ablación sinRV,22,euclidea,z
+asinh30-en,asinh30,30,asinh de 1000 veces el retorno,1,euclidea,ninguno
+volret30-en,volret30,30,retorno dividido por volatilidad realizada,1,euclidea,ninguno
+mom30-ez,mom30,30,"retorno asinh, varianza, asimetría y exceso de curtosis",4,euclidea,z
+mom30-er,mom30,30,"retorno asinh, varianza, asimetría y exceso de curtosis",4,euclidea,robusto
+mom30-cz,mom30,30,"retorno asinh, varianza, asimetría y exceso de curtosis",4,coseno,z
+mom30-mz,mom30,30,"retorno asinh, varianza, asimetría y exceso de curtosis",4,mahalanobis,z
+asim30-en,asim30,30,asimetría,1,euclidea,ninguno
+cola30-en,cola30,30,exceso de curtosis,1,euclidea,ninguno
+var30-en,var30,30,varianza de retornos por segundo,1,euclidea,ninguno
+rv30-en,rv30,30,volatilidad realizada,1,euclidea,ninguno
+rango30-ez,rango30,30,rango máximo-mínimo y cuerpo de la vela,2,euclidea,z
+volumen30-er,volumen30,30,"log de volumen base, cotizado y operaciones, fracción de segundos activos",4,euclidea,robusto
+volumen30-ez,volumen30,30,"log de volumen base, cotizado y operaciones, fracción de segundos activos",4,euclidea,z
+flujo30-er,flujo30,30,"desequilibrio taker en base y cotizada, VWAP frente al cierre",3,euclidea,robusto
+flujo30-ez,flujo30,30,"desequilibrio taker en base y cotizada, VWAP frente al cierre",3,euclidea,z
+orden30-en,orden30,30,desequilibrio taker en moneda base,1,euclidea,ninguno
+ksN30-en,ksN30,30,"KS con signo por tercil, referencia N",6,euclidea,ninguno
+ksN30-ez,ksN30,30,"KS con signo por tercil, referencia N",6,euclidea,z
+sinN30-ez,sinN30,30,KS omitiendo referencia N,12,euclidea,z
+ksH30-en,ksH30,30,"KS con signo por tercil, referencia H",6,euclidea,ninguno
+ksH30-ez,ksH30,30,"KS con signo por tercil, referencia H",6,euclidea,z
+sinH30-ez,sinH30,30,KS omitiendo referencia H,12,euclidea,z
+ksD30-en,ksD30,30,"KS con signo por tercil, referencia D",6,euclidea,ninguno
+ksD30-ez,ksD30,30,"KS con signo por tercil, referencia D",6,euclidea,z
+sinD30-ez,sinD30,30,KS omitiendo referencia D,12,euclidea,z
+ksAbs30-ez,ksAbs30,30,"KS sin signo, tres referencias",9,euclidea,z
+ks30-ez,ks30,30,"18 KS con signo frente a normal, historia y día",18,euclidea,z
+ks30-cn,ks30,30,"18 KS con signo frente a normal, historia y día",18,coseno,ninguno
+ks30-er,ks30,30,"18 KS con signo frente a normal, historia y día",18,euclidea,robusto
+ks30-mz,ks30,30,"18 KS con signo frente a normal, historia y día",18,mahalanobis,z
+foto30-ez,foto30,30,"momentos, RV y KS",23,euclidea,z
+foto30-cz,foto30,30,"momentos, RV y KS",23,coseno,z
+sinKS30-ez,sinKS30,30,ablación sinKS,5,euclidea,z
+sinMom30-ez,sinMom30,30,ablación sinMom,19,euclidea,z
+sinRV30-ez,sinRV30,30,ablación sinRV,22,euclidea,z
+rrseq10-ez,rrseq10,10,retornos por minuto,10,euclidea,z
+rrseq10-cn,rrseq10,10,retornos por minuto,10,coseno,ninguno
+rvvseq10-ez,rvvseq10,10,varianza realizada por minuto,10,euclidea,z
+rvvseq10-cn,rvvseq10,10,varianza realizada por minuto,10,coseno,ninguno
+vvseq10-ez,vvseq10,10,volumen por minuto,10,euclidea,z
+vvseq10-cn,vvseq10,10,volumen por minuto,10,coseno,ninguno
+ffseq10-ez,ffseq10,10,flujo neto por minuto,10,euclidea,z
+ffseq10-cn,ffseq10,10,flujo neto por minuto,10,coseno,ninguno
+rrseq30-ez,rrseq30,30,retornos por minuto,30,euclidea,z
+rrseq30-cn,rrseq30,30,retornos por minuto,30,coseno,ninguno
+rvvseq30-ez,rvvseq30,30,varianza realizada por minuto,30,euclidea,z
+rvvseq30-cn,rvvseq30,30,varianza realizada por minuto,30,coseno,ninguno
+vvseq30-ez,vvseq30,30,volumen por minuto,30,euclidea,z
+vvseq30-cn,vvseq30,30,volumen por minuto,30,coseno,ninguno
+ffseq30-ez,ffseq30,30,flujo neto por minuto,30,euclidea,z
+ffseq30-cn,ffseq30,30,flujo neto por minuto,30,coseno,ninguno
+hora-en,hora,UTC,fase intradía,2,euclidea,ninguno
+dia-ez,dia,1440,"retorno, RV media, volumen medio y RV relativa",4,euclidea,z
+dia-er,dia,1440,"retorno, RV media, volumen medio y RV relativa",4,euclidea,robusto
+fourier-ez,fourier,360,"potencia de RV por minuto, DC y cuatro bandas",5,euclidea,z
+fourier-er,fourier,360,"potencia de RV por minuto, DC y cuatro bandas",5,euclidea,robusto
+fourier-cz,fourier,360,"potencia de RV por minuto, DC y cuatro bandas",5,coseno,z
+retMulti-ez,retMulti,1/10/30,ret en tres escalas,3,euclidea,z
+retMulti-er,retMulti,1/10/30,ret en tres escalas,3,euclidea,robusto
+skewMulti-ez,skewMulti,1/10/30,skew en tres escalas,3,euclidea,z
+skewMulti-er,skewMulti,1/10/30,skew en tres escalas,3,euclidea,robusto
+kurtMulti-ez,kurtMulti,1/10/30,kurt en tres escalas,3,euclidea,z
+kurtMulti-er,kurtMulti,1/10/30,kurt en tres escalas,3,euclidea,robusto
+rvMulti-ez,rvMulti,1/10/30,rv en tres escalas,3,euclidea,z
+rvMulti-er,rvMulti,1/10/30,rv en tres escalas,3,euclidea,robusto
+volMulti-ez,volMulti,1/10/30,vol en tres escalas,3,euclidea,z
+volMulti-er,volMulti,1/10/30,vol en tres escalas,3,euclidea,robusto
+flowMulti-ez,flowMulti,1/10/30,flow en tres escalas,3,euclidea,z
+flowMulti-er,flowMulti,1/10/30,flow en tres escalas,3,euclidea,robusto
+fotoMulti-ez,fotoMulti,1/10/30,"tres escalas con momentos, RV y KS",69,euclidea,z
+fotoMulti-cz,fotoMulti,1/10/30,"tres escalas con momentos, RV y KS",69,coseno,z
+fotoMulti-mz,fotoMulti,1/10/30,"tres escalas con momentos, RV y KS",69,mahalanobis,z
+lags-ez,lags,180,"retornos rezagados, diferencia y desvío",8,euclidea,z

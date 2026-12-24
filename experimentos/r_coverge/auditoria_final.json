@@ -1,0 +1,13 @@
+{
+  "md5": "02236db2a4c9763db2c59a1278e1040b",
+  "notebooks_ejecutados": 642,
+  "ajustes_grilla": 135648,
+  "experimentos_knn": 635,
+  "controles": 7,
+  "filas_maestra": 10476,
+  "duplicados": 0,
+  "fallidos": 0,
+  "predicciones_recalculadas_wf": 18,
+  "filas_predicciones_wf": 56574,
+  "niveles": "pendientes de definición"
+}

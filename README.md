@@ -14,11 +14,12 @@ Research on Bitcoin price direction at 10-, 15-, and 30-minute horizons. The wor
 | Movement vs. sign (Oct 2026) | 5-minute classification | BA of 0.623 for **leaving the neutral class**, compared with 0.524 for **direction** | Same design |
 | Neural E2 (Dec 2026) | 3 classes, 10-minute horizon, test set | Median LSTM: F1 0.349 / BA 0.353 (120 configurations) | Persistence: 0.394 |
 | E3 (Dec 2026) | Binary direction at 600 s, Nov 2026 test set (4,316 cases, 30 days) | Seven families with BA from 0.518 to 0.531. Mixture of experts performs best (F1 0.5305 / BA 0.5306) | Selection and threshold determined using calibration only |
+| [R Coverge](experimentos/r_coverge/README.md) | Binary direction at 10, 15 and 30 minutes, Aug–Oct 2026 walk-forward evaluation | Selected KNN ensembles reached balanced accuracies of 0.5141, 0.4983 and 0.5138, respectively | All six log-loss intervals against the selected controls included zero across the binary and three-class tasks |
 
 ```mermaid
 xychart-beta
-    title "E3 · Balanced accuracy en test (binario, 600 s)"
-    x-axis ["Expertos", "Kronos", "Futuros", "LightGBM", "Bayes", "LSTM Fourier", "LSTM info"]
+    title "E3 · Test balanced accuracy (binary, 600 s)"
+    x-axis ["Experts", "Kronos", "Futures", "LightGBM", "Bayes", "LSTM Fourier", "LSTM info"]
     y-axis "BA" 0.5 --> 0.54
     bar [0.5306, 0.5255, 0.5254, 0.5224, 0.5216, 0.5189, 0.5182]
 ```
@@ -91,6 +92,7 @@ The confirmation protocol (600/900/1800 s horizons, binary and 3-class tasks, em
 | `eda/` | Modular EDA: general preparation, six per-variable analyses, and consolidation |
 | `notebooks/r_v1.ipynb` | Multi-horizon E1 |
 | `notebooks/r_converge.ipynb` | Distribution analysis and convergence experiments |
+| [`experimentos/r_coverge/`](experimentos/r_coverge/README.md) | KNN study with 143 individual kernels, combinations of up to five, seven controls and [642 executed notebooks](https://github.com/Miguithub/r/releases/tag/r-coverge-knn-v1) |
 | `notebooks/mem_cruzada_v3_2.ipynb` | Four calibrated approaches and cross-memory |
 | `notebooks/variables_MI_v3_1.ipynb` | Mutual information, lagged dependence, and conditional dependence |
 | `notebooks/direccion_complemento.ipynb` | Recurrent, econometric, and historical baselines |
@@ -102,6 +104,8 @@ The confirmation protocol (600/900/1800 s horizons, binary and 3-class tasks, em
 | `docs/E4_diseno.md` | E4 confirmation protocol |
 
 ## Reproduction
+
+For the nearest-neighbor study, follow the [R Coverge instructions](experimentos/r_coverge/README.md#reproduction). The steps below cover the earlier experiments.
 
 1. `pip install -r requirements.txt` (use a Colab GPU for PyTorch).
 2. Prepare `BTCUSDT-1s-merged-2023-04-to-2026-10.parquet` with `data_pipeline/BTC_1s_2023_2026.ipynb` and verify the SHA-256 hash.
