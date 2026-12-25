@@ -1,0 +1,7 @@
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+pyarrow==26.0.1
+lightgbm==4.7.0
+threadpoolctl==3.8.0
+scikit-learn==1.9.1

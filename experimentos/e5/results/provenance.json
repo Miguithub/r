@@ -1,0 +1,2024 @@
+{
+  "source_sha256": "b7a6a9c94c1a2a87a98a1db58e10e3b1c929e8f7057b6e21d7e9b9f7f5823be7",
+  "anchors": [
+    7200,
+    40870
+  ],
+  "selection_sha256": "7bbf25aadbdea543dda2ea317f421ad98aa11bf7a9e2f45d98d4ba802e338ba5",
+  "origins": [
+    {
+      "h": 600,
+      "start": 5760,
+      "end_exclusive": 10149,
+      "maturity_ms": 1690672200000,
+      "first_ms": 1690677000000,
+      "last_ms": 1698575400000,
+      "n_fit": 5086
+    },
+    {
+      "h": 900,
+      "start": 5760,
+      "end_exclusive": 10149,
+      "maturity_ms": 1690672500000,
+      "first_ms": 1690677000000,
+      "last_ms": 1698575400000,
+      "n_fit": 5086
+    },
+    {
+      "h": 1800,
+      "start": 5760,
+      "end_exclusive": 10149,
+      "maturity_ms": 1690673400000,
+      "first_ms": 1690677000000,
+      "last_ms": 1698575400000,
+      "n_fit": 5086
+    },
+    {
+      "h": 600,
+      "start": 10149,
+      "end_exclusive": 14538,
+      "maturity_ms": 1698572400000,
+      "first_ms": 1698577200000,
+      "last_ms": 1706475600000,
+      "n_fit": 9475
+    },
+    {
+      "h": 900,
+      "start": 10149,
+      "end_exclusive": 14538,
+      "maturity_ms": 1698572700000,
+      "first_ms": 1698577200000,
+      "last_ms": 1706475600000,
+      "n_fit": 9475
+    },
+    {
+      "h": 1800,
+      "start": 10149,
+      "end_exclusive": 14538,
+      "maturity_ms": 1698573600000,
+      "first_ms": 1698577200000,
+      "last_ms": 1706475600000,
+      "n_fit": 9475
+    },
+    {
+      "h": 600,
+      "start": 14538,
+      "end_exclusive": 18927,
+      "maturity_ms": 1706472600000,
+      "first_ms": 1706477400000,
+      "last_ms": 1714375800000,
+      "n_fit": 13864
+    },
+    {
+      "h": 900,
+      "start": 14538,
+      "end_exclusive": 18927,
+      "maturity_ms": 1706472900000,
+      "first_ms": 1706477400000,
+      "last_ms": 1714375800000,
+      "n_fit": 13864
+    },
+    {
+      "h": 1800,
+      "start": 14538,
+      "end_exclusive": 18927,
+      "maturity_ms": 1706473800000,
+      "first_ms": 1706477400000,
+      "last_ms": 1714375800000,
+      "n_fit": 13864
+    },
+    {
+      "h": 600,
+      "start": 18927,
+      "end_exclusive": 23316,
+      "maturity_ms": 1714372800000,
+      "first_ms": 1714377600000,
+      "last_ms": 1722276000000,
+      "n_fit": 18253
+    },
+    {
+      "h": 900,
+      "start": 18927,
+      "end_exclusive": 23316,
+      "maturity_ms": 1714373100000,
+      "first_ms": 1714377600000,
+      "last_ms": 1722276000000,
+      "n_fit": 18253
+    },
+    {
+      "h": 1800,
+      "start": 18927,
+      "end_exclusive": 23316,
+      "maturity_ms": 1714374000000,
+      "first_ms": 1714377600000,
+      "last_ms": 1722276000000,
+      "n_fit": 18253
+    },
+    {
+      "h": 600,
+      "start": 23316,
+      "end_exclusive": 27705,
+      "maturity_ms": 1722273000000,
+      "first_ms": 1722277800000,
+      "last_ms": 1730176200000,
+      "n_fit": 22642
+    },
+    {
+      "h": 900,
+      "start": 23316,
+      "end_exclusive": 27705,
+      "maturity_ms": 1722273300000,
+      "first_ms": 1722277800000,
+      "last_ms": 1730176200000,
+      "n_fit": 22642
+    },
+    {
+      "h": 1800,
+      "start": 23316,
+      "end_exclusive": 27705,
+      "maturity_ms": 1722274200000,
+      "first_ms": 1722277800000,
+      "last_ms": 1730176200000,
+      "n_fit": 22642
+    },
+    {
+      "h": 600,
+      "start": 27705,
+      "end_exclusive": 32094,
+      "maturity_ms": 1730173200000,
+      "first_ms": 1730178000000,
+      "last_ms": 1738076400000,
+      "n_fit": 27031
+    },
+    {
+      "h": 900,
+      "start": 27705,
+      "end_exclusive": 32094,
+      "maturity_ms": 1730173500000,
+      "first_ms": 1730178000000,
+      "last_ms": 1738076400000,
+      "n_fit": 27031
+    },
+    {
+      "h": 1800,
+      "start": 27705,
+      "end_exclusive": 32094,
+      "maturity_ms": 1730174400000,
+      "first_ms": 1730178000000,
+      "last_ms": 1738076400000,
+      "n_fit": 27031
+    },
+    {
+      "h": 600,
+      "start": 32094,
+      "end_exclusive": 36483,
+      "maturity_ms": 1738073400000,
+      "first_ms": 1738078200000,
+      "last_ms": 1745976600000,
+      "n_fit": 31420
+    },
+    {
+      "h": 900,
+      "start": 32094,
+      "end_exclusive": 36483,
+      "maturity_ms": 1738073700000,
+      "first_ms": 1738078200000,
+      "last_ms": 1745976600000,
+      "n_fit": 31420
+    },
+    {
+      "h": 1800,
+      "start": 32094,
+      "end_exclusive": 36483,
+      "maturity_ms": 1738074600000,
+      "first_ms": 1738078200000,
+      "last_ms": 1745976600000,
+      "n_fit": 31420
+    },
+    {
+      "h": 600,
+      "start": 36483,
+      "end_exclusive": 40872,
+      "maturity_ms": 1745973600000,
+      "first_ms": 1745978400000,
+      "last_ms": 1753876800000,
+      "n_fit": 35809
+    },
+    {
+      "h": 900,
+      "start": 36483,
+      "end_exclusive": 40872,
+      "maturity_ms": 1745973900000,
+      "first_ms": 1745978400000,
+      "last_ms": 1753876800000,
+      "n_fit": 35809
+    },
+    {
+      "h": 1800,
+      "start": 36483,
+      "end_exclusive": 40872,
+      "maturity_ms": 1745974800000,
+      "first_ms": 1745978400000,
+      "last_ms": 1753876800000,
+      "n_fit": 35809
+    }
+  ],
+  "components": [
+    "C1_0017",
+    "C1_0018",
+    "C1_0021",
+    "C1_0348",
+    "C1_0450",
+    "C2_0055",
+    "C2_0305",
+    "C2_0307",
+    "C3_0003",
+    "C3_0004",
+    "C3_0007",
+    "C3_0008",
+    "C3_0013",
+    "C3_0015",
+    "C3_0016",
+    "C3_0022",
+    "C3_0025",
+    "C3_0026",
+    "C3_0028",
+    "C3_0029",
+    "C3_0030",
+    "C3_0031",
+    "C3_0073",
+    "C3_0095",
+    "C3_0096",
+    "C3_0102",
+    "C3_0103",
+    "C3_0123",
+    "C3_0124",
+    "C3_0125",
+    "C3_0126",
+    "C3_0128",
+    "C3_0129",
+    "C3_0130",
+    "C3_0131",
+    "C3_0132",
+    "C3_0133",
+    "C3_0134",
+    "C3_0136",
+    "C3_0138",
+    "C3_0139",
+    "C3_0142",
+    "C3_0143",
+    "C3_0144",
+    "C3_0146",
+    "C3_0148",
+    "C3_0149",
+    "C3_0153",
+    "C3_0154",
+    "C3_0155",
+    "C3_0159",
+    "C3_0160",
+    "C3_0161",
+    "C3_0162",
+    "C3_0163",
+    "C3_0164",
+    "C3_0165",
+    "C3_0166",
+    "C3_0167",
+    "C3_0168",
+    "C3_0169",
+    "C3_0171",
+    "C3_0172",
+    "C3_0173",
+    "C3_0174",
+    "C3_0175",
+    "C3_0277",
+    "C3_0278",
+    "C3_0282",
+    "C3_0283",
+    "C3_0287",
+    "C3_0288",
+    "C3_0289",
+    "C3_0290",
+    "C3_0293",
+    "C3_0297",
+    "C3_0300",
+    "C3_0301",
+    "C3_0324",
+    "C3_0377",
+    "C3_0378",
+    "C3_0396",
+    "C3_0485",
+    "C3_0486",
+    "C3_0487",
+    "C3_0495",
+    "C3_0527",
+    "C3_0532",
+    "C3_0541",
+    "C3_0549",
+    "C3_0550",
+    "C3_0571"
+  ],
+  "config": {
+    "600": {
+      "components": [
+        [
+          "C1_0017",
+          0
+        ],
+        [
+          "C1_0018",
+          0
+        ],
+        [
+          "C3_0003",
+          0
+        ],
+        [
+          "C3_0008",
+          0
+        ],
+        [
+          "C3_0016",
+          0
+        ],
+        [
+          "C3_0022",
+          0
+        ],
+        [
+          "C3_0028",
+          0
+        ],
+        [
+          "C3_0029",
+          0
+        ],
+        [
+          "C3_0031",
+          0
+        ],
+        [
+          "C3_0103",
+          0
+        ],
+        [
+          "C3_0123",
+          0
+        ],
+        [
+          "C3_0125",
+          0
+        ],
+        [
+          "C3_0126",
+          0
+        ],
+        [
+          "C3_0128",
+          0
+        ],
+        [
+          "C3_0130",
+          0
+        ],
+        [
+          "C3_0131",
+          0
+        ],
+        [
+          "C3_0133",
+          0
+        ],
+        [
+          "C3_0134",
+          0
+        ],
+        [
+          "C3_0139",
+          0
+        ],
+        [
+          "C3_0142",
+          0
+        ],
+        [
+          "C3_0143",
+          0
+        ],
+        [
+          "C3_0146",
+          0
+        ],
+        [
+          "C3_0149",
+          0
+        ],
+        [
+          "C3_0153",
+          0
+        ],
+        [
+          "C3_0154",
+          0
+        ],
+        [
+          "C3_0155",
+          0
+        ],
+        [
+          "C3_0159",
+          0
+        ],
+        [
+          "C3_0160",
+          0
+        ],
+        [
+          "C3_0163",
+          0
+        ],
+        [
+          "C3_0167",
+          0
+        ],
+        [
+          "C3_0169",
+          0
+        ],
+        [
+          "C3_0171",
+          0
+        ],
+        [
+          "C3_0172",
+          0
+        ],
+        [
+          "C3_0173",
+          0
+        ],
+        [
+          "C3_0175",
+          0
+        ],
+        [
+          "C3_0277",
+          0
+        ],
+        [
+          "C3_0278",
+          0
+        ],
+        [
+          "C3_0283",
+          0
+        ],
+        [
+          "C3_0288",
+          0
+        ],
+        [
+          "C3_0289",
+          0
+        ],
+        [
+          "C3_0290",
+          0
+        ],
+        [
+          "C3_0293",
+          0
+        ],
+        [
+          "C3_0300",
+          0
+        ],
+        [
+          "C3_0301",
+          0
+        ],
+        [
+          "C3_0396",
+          0
+        ],
+        [
+          "C3_0485",
+          0
+        ],
+        [
+          "C3_0532",
+          0
+        ]
+      ],
+      "groups": [
+        "C1_0018+C3_0134+C3_0175",
+        "C3_0003+C3_0133+C3_0169",
+        "C3_0028+C3_0133+C3_0169",
+        "C3_0029+C3_0125+C3_0173",
+        "C3_0029+C3_0133+C3_0169",
+        "C3_0029+C3_0142+C3_0173",
+        "C3_0029+C3_0154+C3_0173",
+        "C3_0031+C3_0125+C3_0283",
+        "C3_0031+C3_0128+C3_0283",
+        "C3_0031+C3_0175+C3_0278",
+        "C3_0103+C3_0169+C3_0301",
+        "C3_0103+C3_0283+C3_0301",
+        "C3_0123+C3_0131+C3_0167",
+        "C3_0123+C3_0142+C3_0160",
+        "C3_0125+C3_0128+C3_0485",
+        "C3_0126+C3_0153+C3_0171",
+        "C3_0128+C3_0146+C3_0290",
+        "C3_0130+C3_0143+C3_0485",
+        "C3_0131+C3_0159+C3_0167",
+        "C3_0131+C3_0167+C3_0278",
+        "C3_0133+C3_0149+C3_0167",
+        "C3_0133+C3_0169+C3_0172",
+        "C3_0133+C3_0169+C3_0277",
+        "C3_0133+C3_0277+C3_0532",
+        "C3_0139+C3_0175+C3_0283",
+        "C3_0142+C3_0160+C3_0167",
+        "C3_0142+C3_0160+C3_0175",
+        "C3_0142+C3_0160+C3_0300",
+        "C3_0149+C3_0159+C3_0167",
+        "C3_0149+C3_0167+C3_0169",
+        "C3_0149+C3_0167+C3_0173",
+        "C3_0149+C3_0175+C3_0293"
+      ],
+      "n_individual": 9,
+      "individuals": [
+        "C1_0017",
+        "C3_0008",
+        "C3_0016",
+        "C3_0022",
+        "C3_0155",
+        "C3_0163",
+        "C3_0288",
+        "C3_0289",
+        "C3_0396"
+      ]
+    },
+    "900": {
+      "components": [
+        [
+          "C1_0018",
+          0
+        ],
+        [
+          "C1_0021",
+          0
+        ],
+        [
+          "C1_0348",
+          0
+        ],
+        [
+          "C1_0450",
+          0
+        ],
+        [
+          "C2_0055",
+          0
+        ],
+        [
+          "C2_0307",
+          0
+        ],
+        [
+          "C3_0003",
+          0
+        ],
+        [
+          "C3_0004",
+          0
+        ],
+        [
+          "C3_0007",
+          0
+        ],
+        [
+          "C3_0008",
+          0
+        ],
+        [
+          "C3_0013",
+          0
+        ],
+        [
+          "C3_0025",
+          0
+        ],
+        [
+          "C3_0026",
+          0
+        ],
+        [
+          "C3_0029",
+          0
+        ],
+        [
+          "C3_0030",
+          0
+        ],
+        [
+          "C3_0073",
+          0
+        ],
+        [
+          "C3_0095",
+          0
+        ],
+        [
+          "C3_0096",
+          0
+        ],
+        [
+          "C3_0102",
+          0
+        ],
+        [
+          "C3_0124",
+          0
+        ],
+        [
+          "C3_0125",
+          0
+        ],
+        [
+          "C3_0126",
+          0
+        ],
+        [
+          "C3_0128",
+          0
+        ],
+        [
+          "C3_0129",
+          0
+        ],
+        [
+          "C3_0130",
+          0
+        ],
+        [
+          "C3_0131",
+          0
+        ],
+        [
+          "C3_0132",
+          0
+        ],
+        [
+          "C3_0133",
+          0
+        ],
+        [
+          "C3_0136",
+          0
+        ],
+        [
+          "C3_0138",
+          0
+        ],
+        [
+          "C3_0139",
+          0
+        ],
+        [
+          "C3_0143",
+          0
+        ],
+        [
+          "C3_0144",
+          0
+        ],
+        [
+          "C3_0148",
+          0
+        ],
+        [
+          "C3_0149",
+          0
+        ],
+        [
+          "C3_0153",
+          0
+        ],
+        [
+          "C3_0160",
+          0
+        ],
+        [
+          "C3_0161",
+          0
+        ],
+        [
+          "C3_0162",
+          0
+        ],
+        [
+          "C3_0164",
+          0
+        ],
+        [
+          "C3_0165",
+          0
+        ],
+        [
+          "C3_0166",
+          0
+        ],
+        [
+          "C3_0167",
+          0
+        ],
+        [
+          "C3_0168",
+          0
+        ],
+        [
+          "C3_0169",
+          0
+        ],
+        [
+          "C3_0171",
+          0
+        ],
+        [
+          "C3_0172",
+          0
+        ],
+        [
+          "C3_0173",
+          0
+        ],
+        [
+          "C3_0175",
+          0
+        ],
+        [
+          "C3_0278",
+          0
+        ],
+        [
+          "C3_0282",
+          0
+        ],
+        [
+          "C3_0287",
+          0
+        ],
+        [
+          "C3_0288",
+          0
+        ],
+        [
+          "C3_0289",
+          0
+        ],
+        [
+          "C3_0290",
+          0
+        ],
+        [
+          "C3_0300",
+          0
+        ],
+        [
+          "C3_0324",
+          0
+        ],
+        [
+          "C3_0377",
+          0
+        ],
+        [
+          "C3_0485",
+          0
+        ],
+        [
+          "C3_0486",
+          0
+        ],
+        [
+          "C3_0487",
+          0
+        ],
+        [
+          "C3_0527",
+          0
+        ],
+        [
+          "C3_0541",
+          0
+        ],
+        [
+          "C3_0549",
+          0
+        ],
+        [
+          "C3_0550",
+          0
+        ],
+        [
+          "C3_0571",
+          0
+        ]
+      ],
+      "groups": [
+        "C1_0018+C3_0143+C3_0485",
+        "C1_0450+C3_0003+C3_0148+C3_0166",
+        "C1_0450+C3_0003+C3_0149+C3_0167",
+        "C1_0450+C3_0149+C3_0167",
+        "C2_0055+C3_0125+C3_0161",
+        "C2_0307+C3_0129+C3_0165",
+        "C3_0003+C3_0133+C3_0169",
+        "C3_0003+C3_0149+C3_0167",
+        "C3_0025+C3_0143+C3_0161",
+        "C3_0029+C3_0173+C3_0549",
+        "C3_0030+C3_0143+C3_0282",
+        "C3_0030+C3_0168+C3_0282",
+        "C3_0030+C3_0282+C3_0527",
+        "C3_0073+C3_0129+C3_0165",
+        "C3_0073+C3_0130+C3_0166",
+        "C3_0073+C3_0148+C3_0166",
+        "C3_0073+C3_0149+C3_0167",
+        "C3_0095+C3_0130+C3_0166",
+        "C3_0124+C3_0149+C3_0167",
+        "C3_0124+C3_0160+C3_0549",
+        "C3_0125+C3_0128+C3_0161",
+        "C3_0125+C3_0128+C3_0377",
+        "C3_0125+C3_0128+C3_0485",
+        "C3_0125+C3_0161+C3_0290",
+        "C3_0128+C3_0143+C3_0161",
+        "C3_0128+C3_0143+C3_0485",
+        "C3_0128+C3_0144+C3_0162",
+        "C3_0131+C3_0143+C3_0161",
+        "C3_0131+C3_0143+C3_0167",
+        "C3_0131+C3_0143+C3_0377",
+        "C3_0131+C3_0143+C3_0485",
+        "C3_0132+C3_0143+C3_0485",
+        "C3_0132+C3_0168+C3_0287",
+        "C3_0132+C3_0168+C3_0485",
+        "C3_0133+C3_0143+C3_0161",
+        "C3_0133+C3_0143+C3_0485",
+        "C3_0133+C3_0144+C3_0169",
+        "C3_0133+C3_0153+C3_0171",
+        "C3_0133+C3_0164+C3_0169",
+        "C3_0136+C3_0164+C3_0172",
+        "C3_0138+C3_0143+C3_0282",
+        "C3_0138+C3_0149+C3_0167",
+        "C3_0138+C3_0175+C3_0300",
+        "C3_0138+C3_0282+C3_0300",
+        "C3_0139+C3_0144+C3_0175",
+        "C3_0143+C3_0160+C3_0485",
+        "C3_0143+C3_0161+C3_0164",
+        "C3_0143+C3_0161+C3_0168",
+        "C3_0143+C3_0164+C3_0485",
+        "C3_0143+C3_0168+C3_0485",
+        "C3_0144+C3_0162+C3_0164",
+        "C3_0149+C3_0153+C3_0167",
+        "C3_0149+C3_0167+C3_0173",
+        "C3_0149+C3_0167+C3_0549"
+      ],
+      "n_individual": 22,
+      "individuals": [
+        "C1_0021",
+        "C1_0348",
+        "C3_0004",
+        "C3_0007",
+        "C3_0008",
+        "C3_0013",
+        "C3_0026",
+        "C3_0096",
+        "C3_0102",
+        "C3_0126",
+        "C3_0162",
+        "C3_0278",
+        "C3_0287",
+        "C3_0288",
+        "C3_0289",
+        "C3_0324",
+        "C3_0485",
+        "C3_0486",
+        "C3_0487",
+        "C3_0541",
+        "C3_0550",
+        "C3_0571"
+      ]
+    },
+    "1800": {
+      "components": [
+        [
+          "C1_0018",
+          0
+        ],
+        [
+          "C2_0305",
+          0
+        ],
+        [
+          "C3_0008",
+          0
+        ],
+        [
+          "C3_0015",
+          0
+        ],
+        [
+          "C3_0025",
+          0
+        ],
+        [
+          "C3_0026",
+          0
+        ],
+        [
+          "C3_0030",
+          0
+        ],
+        [
+          "C3_0130",
+          0
+        ],
+        [
+          "C3_0136",
+          0
+        ],
+        [
+          "C3_0138",
+          0
+        ],
+        [
+          "C3_0139",
+          0
+        ],
+        [
+          "C3_0162",
+          0
+        ],
+        [
+          "C3_0166",
+          0
+        ],
+        [
+          "C3_0174",
+          0
+        ],
+        [
+          "C3_0289",
+          0
+        ],
+        [
+          "C3_0297",
+          0
+        ],
+        [
+          "C3_0300",
+          0
+        ],
+        [
+          "C3_0378",
+          0
+        ],
+        [
+          "C3_0486",
+          0
+        ],
+        [
+          "C3_0495",
+          0
+        ]
+      ],
+      "groups": [
+        "C2_0305+C3_0138+C3_0174",
+        "C3_0025+C3_0130+C3_0166",
+        "C3_0030+C3_0300+C3_0495"
+      ],
+      "n_individual": 12,
+      "individuals": [
+        "C1_0018",
+        "C3_0008",
+        "C3_0015",
+        "C3_0026",
+        "C3_0130",
+        "C3_0136",
+        "C3_0139",
+        "C3_0162",
+        "C3_0289",
+        "C3_0297",
+        "C3_0378",
+        "C3_0486"
+      ]
+    }
+  },
+  "registry": {
+    "C1_0017": {
+      "name": "lagged_response",
+      "formula": "sum(r10_i*[r10_i*F_(i-1)>0])/sum(abs(r10_i)) over 89 pairs in 900 s",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,taker_buy_base,taker_sell_base,close",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C1_0018": {
+      "name": "two_sided_close_gap",
+      "formula": "(close-m)/close, m=(VWAP_buy+VWAP_sell)/2 over 1800 s, zero if either side is missing",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,taker_buy_base,taker_sell_base,taker_buy_quote,taker_sell_quote,close",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C1_0021": {
+      "name": "impact_imbalance",
+      "formula": "sum(F*abs(r10))/sum(abs(F*r10))-sum(F)/sum(V) over 1800 s",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,taker_buy_base,taker_sell_base,close",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C1_0348": {
+      "name": "lagged_response_x_amihud",
+      "formula": "(sum(r10_i*[r10_i*F_(i-1)>0])/sum(abs(r10_i)) over 89 pairs in 900 s) * ((u-mean_over_48_previous_anchors)/(|u|+|mean|), u=sum(abs(r10))/sum(volume_quote) over 900 s)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,taker_buy_base,taker_sell_base,close,volume_quote",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C1_0450": {
+      "name": "signed_events_x_two_sided_flow",
+      "formula": "(sum(w*(up-down))/sum(w*(up+down)), w=2^(-age_s/60) over 900 s, 1 s events) * ((u-mean_over_48_previous_anchors)/(|u|+|mean|), u=2*sum(min(B,S))/sum(V) over 1800 s)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,taker_buy_base,taker_sell_base",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C2_0055": {
+      "name": "price_path_area",
+      "formula": "u=r at 10s intervals. Vectors c,a,b,z contain the last 6,30,90,180 observations of u, respectively. Divide each vector by its own (RMS+1e-12). Antisymmetric area of cumsum(b) and cumsum(|b|) divided by sum(|b|)^2.",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,open,close",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C2_0305": {
+      "name": "breadth_fifth_moment_multitaper",
+      "formula": "u=up-down at 10s intervals. Vectors c,a,b,z contain the last 6,30,90,180 observations of u, respectively. Divide each vector by its own (RMS+1e-12). Multiply the fifth central moment of z by the mean of sign(current G - previous G) over the 7 previous available anchors (0 at initialization). G=log(mean power in k1..8 / mean power in k16..45) for centered r using 3 orthogonal sine tapers and the last 180 bars unless otherwise specified.",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,open,close",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C2_0307": {
+      "name": "breadth_path_area",
+      "formula": "u=up-down at 10s intervals. Vectors c,a,b,z contain the last 6,30,90,180 observations of u, respectively. Divide each vector by its own (RMS+1e-12). Antisymmetric area of cumsum(b) and cumsum(|b|) divided by sum(|b|)^2.",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,open,close",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0003": {
+      "name": "acceleration",
+      "formula": "sum(r) over the last 450s - sum(r) over the preceding 450s",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0004": {
+      "name": "bollinger_pct_b",
+      "formula": "0.5+(C-mean(C10,15m))/(4*sd(C10,15m))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0007": {
+      "name": "rebound_from_low",
+      "formula": "ln(C/min(L,4h))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0008": {
+      "name": "vwap_gap",
+      "formula": "(C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0013": {
+      "name": "stochastic_oscillator",
+      "formula": "(2*C-max(H,5m)-min(L,5m))/(max(H,5m)-min(L,5m))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 300,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0015": {
+      "name": "directional_movement",
+      "formula": "(P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0016": {
+      "name": "chaikin_money_flow",
+      "formula": "sum(CLV*V10)/sum(V10) over 30m",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low,volume_base",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0022": {
+      "name": "aggressor_imbalance",
+      "formula": "(sum(B)-sum(S))/(sum(B)+sum(S)) over 15m",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,taker_buy_base,taker_sell_base",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0025": {
+      "name": "daily_candle_body",
+      "formula": "ln(C/O24h) where O24h is the opening price of the rolling 24h window",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open",
+      "window_seconds": 86400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0026": {
+      "name": "breakout",
+      "formula": "(max(C-H30m_previous,0)-max(L30m_previous-C,0))/(H30m_previous-L30m_previous)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0028": {
+      "name": "daily_sine",
+      "formula": "sin(2*pi*t/86400), t in UTC seconds since 2023-04-01",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc",
+      "window_seconds": 10,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0029": {
+      "name": "daily_cosine",
+      "formula": "cos(2*pi*t/86400), t in UTC seconds since 2023-04-01",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc",
+      "window_seconds": 10,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0030": {
+      "name": "weekly_sine",
+      "formula": "sin(2*pi*t/604800), t in UTC seconds since 2023-04-01",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc",
+      "window_seconds": 10,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0031": {
+      "name": "weekly_cosine",
+      "formula": "cos(2*pi*t/604800), t in UTC seconds since 2023-04-01",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc",
+      "window_seconds": 10,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0073": {
+      "name": "acceleration_x_bollinger_bandwidth",
+      "formula": "(sum(r) over the last 450s - sum(r) over the preceding 450s) * (D(4*sd(C10)/mean(C10) over 15m,4*sd(C10)/mean(C10) over 30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0095": {
+      "name": "bollinger_pct_b_x_zero_return_frequency",
+      "formula": "(0.5+(C-mean(C10,15m))/(4*sd(C10,15m))) * (D(30*count(zero returns at 1s over 1m),count(zero returns at 1s over 30m)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0096": {
+      "name": "bollinger_pct_b_x_range",
+      "formula": "(0.5+(C-mean(C10,15m))/(4*sd(C10,15m))) * (D(max(H)-min(L) over 5m,max(H)-min(L) over the preceding 5m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0102": {
+      "name": "bollinger_pct_b_x_weekly_sine",
+      "formula": "(0.5+(C-mean(C10,15m))/(4*sd(C10,15m))) * (sin(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0103": {
+      "name": "bollinger_pct_b_x_weekly_cosine",
+      "formula": "(0.5+(C-mean(C10,15m))/(4*sd(C10,15m))) * (cos(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0123": {
+      "name": "drawdown_from_high_x_efficiency",
+      "formula": "(ln(C/max(H,4h))) * (abs(sum(logret30m))/sum(abs(logret30m)) over 4h - 0.5)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0124": {
+      "name": "drawdown_from_high_x_parkinson",
+      "formula": "(ln(C/max(H,4h))) * (D(8*PK30m,sum(PK30m,4h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0125": {
+      "name": "drawdown_from_high_x_garman_klass",
+      "formula": "(ln(C/max(H,4h))) * (D(sum(GK30m,1h),sum(PK30m,1h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0126": {
+      "name": "drawdown_from_high_x_rogers_satchell",
+      "formula": "(ln(C/max(H,4h))) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0128": {
+      "name": "drawdown_from_high_x_trade_intensity",
+      "formula": "(ln(C/max(H,4h))) * (D(30*T1m,T30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,trade_count",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0129": {
+      "name": "drawdown_from_high_x_trade_size",
+      "formula": "(ln(C/max(H,4h))) * (D(Q30m/T30m,Q4h/T4h) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,volume_quote,trade_count",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0130": {
+      "name": "drawdown_from_high_x_volume",
+      "formula": "(ln(C/max(H,4h))) * (D(48*V30m,V24h) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,volume_base",
+      "window_seconds": 86400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0131": {
+      "name": "drawdown_from_high_x_zero_return_frequency",
+      "formula": "(ln(C/max(H,4h))) * (D(30*count(zero returns at 1s over 1m),count(zero returns at 1s over 30m)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0132": {
+      "name": "drawdown_from_high_x_range",
+      "formula": "(ln(C/max(H,4h))) * (D(max(H)-min(L) over 5m,max(H)-min(L) over the preceding 5m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0133": {
+      "name": "drawdown_from_high_x_volatility_decay",
+      "formula": "(ln(C/max(H,4h))) * (D(5*RV5m,previous RV25m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0134": {
+      "name": "drawdown_from_high_x_absorption",
+      "formula": "(ln(C/max(H,4h))) * (D(abs(logret30m)/Q30m,sum(abs(logret30m),4h)/Q4h) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,volume_quote",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0136": {
+      "name": "drawdown_from_high_x_daily_sine",
+      "formula": "(ln(C/max(H,4h))) * (sin(2*pi*t/86400), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0138": {
+      "name": "drawdown_from_high_x_weekly_sine",
+      "formula": "(ln(C/max(H,4h))) * (sin(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0139": {
+      "name": "drawdown_from_high_x_weekly_cosine",
+      "formula": "(ln(C/max(H,4h))) * (cos(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0142": {
+      "name": "rebound_from_low_x_parkinson",
+      "formula": "(ln(C/min(L,4h))) * (D(8*PK30m,sum(PK30m,4h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0143": {
+      "name": "rebound_from_low_x_garman_klass",
+      "formula": "(ln(C/min(L,4h))) * (D(sum(GK30m,1h),sum(PK30m,1h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0144": {
+      "name": "rebound_from_low_x_rogers_satchell",
+      "formula": "(ln(C/min(L,4h))) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0146": {
+      "name": "rebound_from_low_x_trade_intensity",
+      "formula": "(ln(C/min(L,4h))) * (D(30*T1m,T30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,low,trade_count",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0148": {
+      "name": "rebound_from_low_x_volume",
+      "formula": "(ln(C/min(L,4h))) * (D(48*V30m,V24h) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,low,volume_base",
+      "window_seconds": 86400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0149": {
+      "name": "rebound_from_low_x_zero_return_frequency",
+      "formula": "(ln(C/min(L,4h))) * (D(30*count(zero returns at 1s over 1m),count(zero returns at 1s over 30m)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0153": {
+      "name": "rebound_from_low_x_flow_concentration",
+      "formula": "(ln(C/min(L,4h))) * (abs(sum(B)-sum(S))/(sum(B)+sum(S)) over 30m - 0.1)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,low,taker_buy_base,taker_sell_base",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0154": {
+      "name": "rebound_from_low_x_daily_sine",
+      "formula": "(ln(C/min(L,4h))) * (sin(2*pi*t/86400), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0155": {
+      "name": "rebound_from_low_x_daily_cosine",
+      "formula": "(ln(C/min(L,4h))) * (cos(2*pi*t/86400), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,low",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0159": {
+      "name": "vwap_gap_x_efficiency",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (abs(sum(logret30m))/sum(abs(logret30m)) over 4h - 0.5)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,volume_base,volume_quote",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0160": {
+      "name": "vwap_gap_x_parkinson",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(8*PK30m,sum(PK30m,4h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low,volume_base,volume_quote",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0161": {
+      "name": "vwap_gap_x_garman_klass",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(sum(GK30m,1h),sum(PK30m,1h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0162": {
+      "name": "vwap_gap_x_rogers_satchell",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0163": {
+      "name": "vwap_gap_x_bollinger_bandwidth",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(4*sd(C10)/mean(C10) over 15m,4*sd(C10)/mean(C10) over 30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0164": {
+      "name": "vwap_gap_x_trade_intensity",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(30*T1m,T30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote,trade_count",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0165": {
+      "name": "vwap_gap_x_trade_size",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(Q30m/T30m,Q4h/T4h) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote,trade_count",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0166": {
+      "name": "vwap_gap_x_volume",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(48*V30m,V24h) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote",
+      "window_seconds": 86400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0167": {
+      "name": "vwap_gap_x_zero_return_frequency",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(30*count(zero returns at 1s over 1m),count(zero returns at 1s over 30m)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0168": {
+      "name": "vwap_gap_x_range",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(max(H)-min(L) over 5m,max(H)-min(L) over the preceding 5m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0169": {
+      "name": "vwap_gap_x_volatility_decay",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (D(5*RV5m,previous RV25m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0171": {
+      "name": "vwap_gap_x_flow_concentration",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (abs(sum(B)-sum(S))/(sum(B)+sum(S)) over 30m - 0.1)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote,taker_buy_base,taker_sell_base",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0172": {
+      "name": "vwap_gap_x_daily_sine",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (sin(2*pi*t/86400), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0173": {
+      "name": "vwap_gap_x_daily_cosine",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (cos(2*pi*t/86400), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0174": {
+      "name": "vwap_gap_x_weekly_sine",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (sin(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0175": {
+      "name": "vwap_gap_x_weekly_cosine",
+      "formula": "((C-VWAP)/VWAP where VWAP=sum(Q,1h)/sum(V,1h)) * (cos(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,volume_base,volume_quote",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0277": {
+      "name": "aroon_x_volatility_decay",
+      "formula": "((argmax(H10)-argmin(L10))/90 over 15m) * (D(5*RV5m,previous RV25m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0278": {
+      "name": "aroon_x_absorption",
+      "formula": "((argmax(H10)-argmin(L10))/90 over 15m) * (D(abs(logret30m)/Q30m,sum(abs(logret30m),4h)/Q4h) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low,volume_quote",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0282": {
+      "name": "aroon_x_weekly_sine",
+      "formula": "((argmax(H10)-argmin(L10))/90 over 15m) * (sin(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,high,low",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0283": {
+      "name": "aroon_x_weekly_cosine",
+      "formula": "((argmax(H10)-argmin(L10))/90 over 15m) * (cos(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,high,low",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0287": {
+      "name": "directional_movement_x_garman_klass",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (D(sum(GK30m,1h),sum(PK30m,1h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0288": {
+      "name": "directional_movement_x_rogers_satchell",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0289": {
+      "name": "directional_movement_x_bollinger_bandwidth",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (D(4*sd(C10)/mean(C10) over 15m,4*sd(C10)/mean(C10) over 30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0290": {
+      "name": "directional_movement_x_trade_intensity",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (D(30*T1m,T30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,high,low,trade_count",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0293": {
+      "name": "directional_movement_x_zero_return_frequency",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (D(30*count(zero returns at 1s over 1m),count(zero returns at 1s over 30m)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0297": {
+      "name": "directional_movement_x_flow_concentration",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (abs(sum(B)-sum(S))/(sum(B)+sum(S)) over 30m - 0.1)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,high,low,taker_buy_base,taker_sell_base",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0300": {
+      "name": "directional_movement_x_weekly_sine",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (sin(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0301": {
+      "name": "directional_movement_x_weekly_cosine",
+      "formula": "((P-N)/(P+N) where P=sum(dH10 if dH10>max(0,-dL10)), N=sum(-dL10 if -dL10>max(0,dH10)), 179 differences over 30m) * (cos(2*pi*t/604800), t in UTC seconds since 2023-04-01)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0324": {
+      "name": "realized_skewness_x_rogers_satchell",
+      "formula": "(sum(r^3)/sum(r^2)^1.5 over 30m) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0377": {
+      "name": "ols_trend_x_garman_klass",
+      "formula": "(sum((j-89.5)*C10[j])/(180*mean(C10)) where j=0..179 over 30m) * (D(sum(GK30m,1h),sum(PK30m,1h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0378": {
+      "name": "ols_trend_x_rogers_satchell",
+      "formula": "(sum((j-89.5)*C10[j])/(180*mean(C10)) where j=0..179 over 30m) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0396": {
+      "name": "volume_balance_x_rogers_satchell",
+      "formula": "(sum(sign(r)*V10)/sum(V10) over 5m) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low,volume_base",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0485": {
+      "name": "breakout_x_garman_klass",
+      "formula": "((max(C-H30m_previous,0)-max(L30m_previous-C,0))/(H30m_previous-L30m_previous)) * (D(sum(GK30m,1h),sum(PK30m,1h)) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0486": {
+      "name": "breakout_x_rogers_satchell",
+      "formula": "((max(C-H30m_previous,0)-max(L30m_previous-C,0))/(H30m_previous-L30m_previous)) * (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0487": {
+      "name": "breakout_x_bollinger_bandwidth",
+      "formula": "((max(C-H30m_previous,0)-max(L30m_previous-C,0))/(H30m_previous-L30m_previous)) * (D(4*sd(C10)/mean(C10) over 15m,4*sd(C10)/mean(C10) over 30m) where D(a,b)=(a-b)/(a+b))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0495": {
+      "name": "breakout_x_flow_concentration",
+      "formula": "((max(C-H30m_previous,0)-max(L30m_previous-C,0))/(H30m_previous-L30m_previous)) * (abs(sum(B)-sum(S))/(sum(B)+sum(S)) over 30m - 0.1)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low,taker_buy_base,taker_sell_base",
+      "window_seconds": 3600,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0527": {
+      "name": "switch_efficient_momentum_long_term_reversion_garman_klass",
+      "formula": "if (D(sum(GK30m,1h),sum(PK30m,1h)) where D(a,b)=(a-b)/(a+b))>0 use tanh(sum(r)/sum(abs(r)) over 1m), otherwise tanh(mean(C30m,3d)/C-1)",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 259200,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0532": {
+      "name": "switch_ols_trend_stochastic_rogers_satchell",
+      "formula": "if (D(RS30m,GK30m) where D(a,b)=(a-b)/(a+b))>0 use tanh(sum((j-89.5)*C10[j])/(180*mean(C10)) where j=0..179 over 30m), otherwise tanh((2*C-max(H,5m)-min(L,5m))/(max(H,5m)-min(L,5m)))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0541": {
+      "name": "switch_ols_trend_stochastic_trade_size",
+      "formula": "if (D(Q30m/T30m,Q4h/T4h) where D(a,b)=(a-b)/(a+b))>0 use tanh(sum((j-89.5)*C10[j])/(180*mean(C10)) where j=0..179 over 30m), otherwise tanh((2*C-max(H,5m)-min(L,5m))/(max(H,5m)-min(L,5m)))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low,volume_quote,trade_count",
+      "window_seconds": 14400,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0549": {
+      "name": "switch_aggressor_imbalance_wick_rejection_range",
+      "formula": "if (D(max(H)-min(L) over 5m,max(H)-min(L) over the preceding 5m) where D(a,b)=(a-b)/(a+b))>0 use tanh((sum(B)-sum(S))/(sum(B)+sum(S)) over 15m), otherwise tanh((O5m+C-max(H,5m)-min(L,5m))/(max(H,5m)-min(L,5m)))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,open,high,low,taker_buy_base,taker_sell_base",
+      "window_seconds": 900,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0550": {
+      "name": "switch_ols_trend_stochastic_range",
+      "formula": "if (D(max(H)-min(L) over 5m,max(H)-min(L) over the preceding 5m) where D(a,b)=(a-b)/(a+b))>0 use tanh(sum((j-89.5)*C10[j])/(180*mean(C10)) where j=0..179 over 30m), otherwise tanh((2*C-max(H,5m)-min(L,5m))/(max(H,5m)-min(L,5m)))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    },
+    "C3_0571": {
+      "name": "switch_ols_trend_stochastic_weekly_cosine",
+      "formula": "if (cos(2*pi*t/604800), t in UTC seconds since 2023-04-01)>0 use tanh(sum((j-89.5)*C10[j])/(180*mean(C10)) where j=0..179 over 30m), otherwise tanh((2*C-max(H,5m)-min(L,5m))/(max(H,5m)-min(L,5m)))",
+      "source_columns": "timestamp_utc,close_timestamp_utc,available_at_utc,close,high,low",
+      "window_seconds": 1800,
+      "normalization": "As specified in the formula. E1 uses historical observations. E2 uses the estimator's normalization."
+    }
+  },
+  "input_sha256": {
+    "feature_matrix": "ea72739a961148b335f44c529cbc84ea88cf640626141d237f6362e756a86dac",
+    "close": "e8b24fad9898b3b1496f248c5f8e2fd2d47086ab0645bdd39e61056fa74b9949",
+    "access_log": "cb716f5443b08e0c95430d316587f631316002af3c2930833a7249402a9aa6dc",
+    "F_0001": "bb7ac223223d5848d1a805e4fa77ed82739f0fe75ad00b034f921c0e75351a1b",
+    "F_0002": "dd735b1e8c8fd02cbebccdcef806ac981bc71d15ddc6472eaf8f2fc22facdffc",
+    "F_0003": "91a1199f1aa6406a441c8bcb6265528a3c7c7809008fb5085fdbd3313dcf42b8",
+    "F_0004": "a6768af611bbd7dba06719144eade3985083a2d457fc58974f00ccfe4708faad",
+    "F_0005": "58714ed7865db4156bad57b63bcf219011336aa307be3d415227a664c7049fc3",
+    "feature_registry": "19c3802fb0cebc9903a075061affe022b198571506079a8cff4b156a1a989148",
+    "logvol": "52e850f33af8564e7782bc04b55c527bbf640ea5b392e733c68aaa9329e09380",
+    "forecast_origins": "dbc738ea1410d483a35ae85a2f3df0f86c31caed9715566b5f53e32cc4da1460"
+  },
+  "convergence": {
+    "sha256": "b7a6a9c94c1a2a87a98a1db58e10e3b1c929e8f7057b6e21d7e9b9f7f5823be7",
+    "plan": "6f2a2924a72df5237a06c7168a65036fdbed862a5a58183073da94c3252f4b6c",
+    "cutoff_ms": 1736899200000,
+    "months": [
+      {
+        "month": "202308",
+        "sha256": "3a309eb1d016a3138575fdd4ea7ec80b19440badd661d02b783e536a9fd2ab10",
+        "n": 144
+      },
+      {
+        "month": "202309",
+        "sha256": "6dfbc0b3734cdc9fde209c59c7e503e146609cbe2a1490e7f9d15c013024c170",
+        "n": 1440
+      },
+      {
+        "month": "202310",
+        "sha256": "9daab267d22855f943fadef4d2e86911df5c681551871fc1c27501c5ef337bcf",
+        "n": 1488
+      },
+      {
+        "month": "202311",
+        "sha256": "28388efc0c6d2f47f808b5d00f48b5b91760c2e6a946c9c986e182ad39acd8ec",
+        "n": 1440
+      },
+      {
+        "month": "202312",
+        "sha256": "396473aa1be0274b28b279d9ac664dc9c54259cbb113c9e9c829bcc821c88eff",
+        "n": 1488
+      },
+      {
+        "month": "202401",
+        "sha256": "f64156d0efa980523535ed5b8715d2771dddcdfecaf78e08ba369b1329b66ec4",
+        "n": 1488
+      },
+      {
+        "month": "202402",
+        "sha256": "99ae080a2884d0fc483520a87887100242a65e9eb0d86feb38061ea0a4017672",
+        "n": 1392
+      },
+      {
+        "month": "202403",
+        "sha256": "ed662b62d5668b7342bbd0668680da5abd39b7a2dff90c38f473d95f577c4301",
+        "n": 1488
+      },
+      {
+        "month": "202404",
+        "sha256": "177732ee2743c3326d137067e1949f53e42a842725641c514d71200999c09d51",
+        "n": 1440
+      },
+      {
+        "month": "202405",
+        "sha256": "567cdaad45ebd22b72588823c0ad5631fef5ce0189371fdb95d1d44c3fc5eb01",
+        "n": 1488
+      },
+      {
+        "month": "202406",
+        "sha256": "39430491650d3fab6b4f740eec8519c243e54be453cd6ea1c6006f0540ba57c5",
+        "n": 1440
+      },
+      {
+        "month": "202407",
+        "sha256": "30d147e257a6e2ca84402aebb7c65fdf4ab4745137f4b33e0ba6dbf7bd71fc27",
+        "n": 1488
+      },
+      {
+        "month": "202408",
+        "sha256": "bc7ae2319f0f556b39302372401b7c8320f1d05def03917f7ecba59df897348b",
+        "n": 1488
+      },
+      {
+        "month": "202409",
+        "sha256": "ac18aeb5a7d4a3d707853305622e718c1a0b8bb2a775aa56a8e97bc34b4432a3",
+        "n": 1440
+      },
+      {
+        "month": "202410",
+        "sha256": "489e1c6a46f8d7558b1738dc13c8a42dffebeb117f63f79a90960a1c08690abe",
+        "n": 1488
+      },
+      {
+        "month": "202411",
+        "sha256": "94fd152379572b85577ecc2ec80f7242d2bcf1a715181ac50de33017994768d2",
+        "n": 1440
+      },
+      {
+        "month": "202412",
+        "sha256": "df9570dd1a468409b3ef0e2eaad3afc35953afe9c3911e751d35fd39961cfda9",
+        "n": 1488
+      },
+      {
+        "month": "202501",
+        "sha256": "58b3ce93a62d38b7194c6c2ed17a369035ff49c8814b9f6f61cad3ef6db4902a",
+        "n": 1488
+      },
+      {
+        "month": "202502",
+        "sha256": "64b8e0b420869be06937364261c2b203b717e66eae44e429eb5eb26654bd438a",
+        "n": 1344
+      },
+      {
+        "month": "202503",
+        "sha256": "f41e7046f2df7f641011aabfe79732efa2358c87364f5db1960325621ddad7d1",
+        "n": 1488
+      },
+      {
+        "month": "202504",
+        "sha256": "c033913e76f8a8f8250be4a166b790090975fa3c24c7aae40395c9a8587731f7",
+        "n": 1440
+      },
+      {
+        "month": "202505",
+        "sha256": "d93beaaac5b9eb536b01bd95b3b08d5445d46abcf43af82b988c76e884fe576c",
+        "n": 1488
+      },
+      {
+        "month": "202506",
+        "sha256": "96a6c25be050717a40582785dd9435ff8a749bed5776a813682777c05e7d57a2",
+        "n": 1440
+      },
+      {
+        "month": "202507",
+        "sha256": "b0bf46caff0deaea64ca956e515a316d275a1685cb15b3eb34ceb68a4a3327cd",
+        "n": 1414
+      }
+    ],
+    "features": [
+      "ks_s_600",
+      "ks_degenerate_600",
+      "ks_q05_600",
+      "ks_q50_600",
+      "ks_q95_600",
+      "ks_s_900",
+      "ks_degenerate_900",
+      "ks_q05_900",
+      "ks_q50_900",
+      "ks_q95_900",
+      "ks_s_1800",
+      "ks_degenerate_1800",
+      "ks_q05_1800",
+      "ks_q50_1800",
+      "ks_q95_1800",
+      "ks_s_3600",
+      "ks_degenerate_3600",
+      "ks_q05_3600",
+      "ks_q50_3600",
+      "ks_q95_3600",
+      "ks_s_21600",
+      "ks_degenerate_21600",
+      "ks_q05_21600",
+      "ks_q50_21600",
+      "ks_q95_21600",
+      "ks_s_86400",
+      "ks_degenerate_86400",
+      "ks_q05_86400",
+      "ks_q50_86400",
+      "ks_q95_86400",
+      "ks_beta",
+      "ks_ref_degenerate"
+    ],
+    "start_ms": 1693269000000,
+    "end_ms": 1753873200000
+  },
+  "plan": {
+    "fold_id": "final",
+    "calendar_id": "174e3b6989437ea9f1e4aa2cddd57271b0c554317fc12880a096bc1a3dc98e9a",
+    "source_sha256": "b7a6a9c94c1a2a87a98a1db58e10e3b1c929e8f7057b6e21d7e9b9f7f5823be7",
+    "interval_seconds": 10,
+    "train_cutoff_utc_ms": 1736899200000,
+    "warmup_end_ms": 1685491200000,
+    "code_sha256": "2a8eae8a31da2c7be85bf0afa67482218a3733cc1a3a7b2d84ee3f4bac7020b6",
+    "pairs": [
+      {
+        "start_ms": 1685491200000,
+        "pair_id": "104c02d4aace3e12637f222d8078769b26601a05feb296d2c7aa4b0217ee1cf7",
+        "request_id": "ee7622595929a5f217007b1a290f4e21b2d73d1ffdf24b639d97d28537593992",
+        "reference_end_exclusive_ms": 1682899200000,
+        "band_start_ms": 1682899200000,
+        "band_end_exclusive_ms": 1685491200000
+      },
+      {
+        "start_ms": 1685577600000,
+        "pair_id": "c173f6f3f797ff3446052ab62802193c02d369646cee893e45fece4ee1c905b4",
+        "request_id": "fb8b711546757cd384a3fcc44e940fb72010ccea2bbeb8337ab032601de7a273",
+        "reference_end_exclusive_ms": 1682985600000,
+        "band_start_ms": 1682985600000,
+        "band_end_exclusive_ms": 1685577600000
+      },
+      {
+        "start_ms": 1688169600000,
+        "pair_id": "3c7ba47af6a83b244b8f66045ca34a5994b3a78c5d81e895ad3c6e11c9234607",
+        "request_id": "5774be8c55b722feedf16adb0b1d7b769f37a95b9fc0196dc35731ff8baa0126",
+        "reference_end_exclusive_ms": 1685577600000,
+        "band_start_ms": 1685577600000,
+        "band_end_exclusive_ms": 1688169600000
+      },
+      {
+        "start_ms": 1690848000000,
+        "pair_id": "43a999f89d95bf6e7ff6d3c976d5a47e3bb2c560d5db6f664835c994f60621de",
+        "request_id": "44bf9540c5e689cf6de241ab32e70ad4ccc162e29367ab1c6d0f2a6b64adc19b",
+        "reference_end_exclusive_ms": 1688256000000,
+        "band_start_ms": 1688256000000,
+        "band_end_exclusive_ms": 1690848000000
+      },
+      {
+        "start_ms": 1693526400000,
+        "pair_id": "87a561895832054c532c995c7a6820d36c09db555b4b778160ac16a71b740320",
+        "request_id": "57f937d2b8c66921a09c2ce1f0bd2488d7a32f9c5dd3c8b09977f2ac57dc9524",
+        "reference_end_exclusive_ms": 1690934400000,
+        "band_start_ms": 1690934400000,
+        "band_end_exclusive_ms": 1693526400000
+      },
+      {
+        "start_ms": 1696118400000,
+        "pair_id": "b414bf40f8bc7b3505ddc7380f14dbd7045854282a9fda8571a7ea2bce6533d8",
+        "request_id": "2b763f9ae0c23703d084af2bd069dfe7ac10e77239321b51cca92ec911048edf",
+        "reference_end_exclusive_ms": 1693526400000,
+        "band_start_ms": 1693526400000,
+        "band_end_exclusive_ms": 1696118400000
+      },
+      {
+        "start_ms": 1698796800000,
+        "pair_id": "a2ac717e85d6c1c8e949ca5df070ff808c8927c9230e94ee6851920ec2cf5212",
+        "request_id": "4d09f0ef1ae1a1b65c28492666f9851caedb7d82aaf046558168ae4416332768",
+        "reference_end_exclusive_ms": 1696204800000,
+        "band_start_ms": 1696204800000,
+        "band_end_exclusive_ms": 1698796800000
+      },
+      {
+        "start_ms": 1701388800000,
+        "pair_id": "d7d31a4829f88d246f246b45cc0fd898b7fd72bad87c58abd0a4346718aee149",
+        "request_id": "4ff628b26d75fa6893ec4cab2d896638fade81c700a95a83ca354ff9b6c1679c",
+        "reference_end_exclusive_ms": 1698796800000,
+        "band_start_ms": 1698796800000,
+        "band_end_exclusive_ms": 1701388800000
+      },
+      {
+        "start_ms": 1704067200000,
+        "pair_id": "bda07ca890a401f5caadcb31f26034e144627cc3179abbf95cc5006dca278a4d",
+        "request_id": "b2827baf46be83a73d583331608eefc29dc88a65a05059f20608a66423f263d0",
+        "reference_end_exclusive_ms": 1701475200000,
+        "band_start_ms": 1701475200000,
+        "band_end_exclusive_ms": 1704067200000
+      },
+      {
+        "start_ms": 1706745600000,
+        "pair_id": "de98bab628b3e148bda367487e18864b64e22bb42301908d4481fb0ac8d35943",
+        "request_id": "48ce945486280044b72548ab826db282d146218b4253347587b23ffd5405f959",
+        "reference_end_exclusive_ms": 1704153600000,
+        "band_start_ms": 1704153600000,
+        "band_end_exclusive_ms": 1706745600000
+      },
+      {
+        "start_ms": 1709251200000,
+        "pair_id": "0f166ccd4635db40f9482c3d02d4023a3b004bfef20300d799aa5daaae06102e",
+        "request_id": "f8b943522f8c6980e4b26645c081d5db2499008e70f21bc5590aa2a5770f6363",
+        "reference_end_exclusive_ms": 1706659200000,
+        "band_start_ms": 1706659200000,
+        "band_end_exclusive_ms": 1709251200000
+      },
+      {
+        "start_ms": 1711929600000,
+        "pair_id": "f78badda01b3e4fa0404b50d2ae5cc0168a2c0c62f97f1d187681daa62ed1961",
+        "request_id": "e22673160a6d3e5c4b3f11f4603905c4153498e18df5486750c244014822b4ef",
+        "reference_end_exclusive_ms": 1709337600000,
+        "band_start_ms": 1709337600000,
+        "band_end_exclusive_ms": 1711929600000
+      },
+      {
+        "start_ms": 1714521600000,
+        "pair_id": "68088efdfa3a5a19e43f519049251844c4d8e5ec6f875a2b13822f3aa86a7beb",
+        "request_id": "40319c86be01e439c6500e38fa60d452aa755ab92da01171fff9c3e292e02d5e",
+        "reference_end_exclusive_ms": 1711929600000,
+        "band_start_ms": 1711929600000,
+        "band_end_exclusive_ms": 1714521600000
+      },
+      {
+        "start_ms": 1717200000000,
+        "pair_id": "8fb48f919543a07c708463e7f20bb324cebf7cb9e667e3353165e8646e465cbe",
+        "request_id": "5a8e7839444c70169f1314de5d4a2e3c2915c0d237d73280a158fa7dbd49a109",
+        "reference_end_exclusive_ms": 1714608000000,
+        "band_start_ms": 1714608000000,
+        "band_end_exclusive_ms": 1717200000000
+      },
+      {
+        "start_ms": 1719792000000,
+        "pair_id": "64a6deb9bf54018aebf9e2e4435cddaea6572839f6f6d8104a6a5f74f7d66aa8",
+        "request_id": "1deaa8c69a8d3175aa331418b6934b7f2a6f821ec27272c77fc267cdd37eaa3c",
+        "reference_end_exclusive_ms": 1717200000000,
+        "band_start_ms": 1717200000000,
+        "band_end_exclusive_ms": 1719792000000
+      },
+      {
+        "start_ms": 1722470400000,
+        "pair_id": "aa180347a9d48aeae507ca356bc9681386bda1c11691c04351a4a00459ef4b52",
+        "request_id": "baa8af24388eaf36604d22cf11aabd2638affb19c6df8e11c897431594fdf375",
+        "reference_end_exclusive_ms": 1719878400000,
+        "band_start_ms": 1719878400000,
+        "band_end_exclusive_ms": 1722470400000
+      },
+      {
+        "start_ms": 1725148800000,
+        "pair_id": "5917a70746bf4e28d18b109be6068fe749e4cdd0ece03717a5cceccc9cbe2ba6",
+        "request_id": "8d89a2970f87b27b985f6e0412530c3f27edff8f917ed4fc33ac6db8ea36aef4",
+        "reference_end_exclusive_ms": 1722556800000,
+        "band_start_ms": 1722556800000,
+        "band_end_exclusive_ms": 1725148800000
+      },
+      {
+        "start_ms": 1727740800000,
+        "pair_id": "3693dd2b3ad221a25e7deb80b92876d5fffa6f4d6511b8f357dc42831a52b429",
+        "request_id": "a198c349310a7a6c53b824b8bba6847027de0f40d2469f03ff8ae5d057c8f77c",
+        "reference_end_exclusive_ms": 1725148800000,
+        "band_start_ms": 1725148800000,
+        "band_end_exclusive_ms": 1727740800000
+      },
+      {
+        "start_ms": 1730419200000,
+        "pair_id": "a6263a91b96468992562f80089539442ab12c864499d52114b30b70c4f6a4cf1",
+        "request_id": "1a7e44e735278d8d00053e2f4d5eb2c9e69a427491fd166b87aff1b4f30fdcfa",
+        "reference_end_exclusive_ms": 1727827200000,
+        "band_start_ms": 1727827200000,
+        "band_end_exclusive_ms": 1730419200000
+      },
+      {
+        "start_ms": 1733011200000,
+        "pair_id": "672b922961fe2c0ad023b83153883f0b38171638a80c6afbe9751dc96d57a754",
+        "request_id": "f40375bd4ab64470237c886248f0b57b3d1a22b7b5d0b11dcf3ab2dfeabc3d7b",
+        "reference_end_exclusive_ms": 1730419200000,
+        "band_start_ms": 1730419200000,
+        "band_end_exclusive_ms": 1733011200000
+      },
+      {
+        "start_ms": 1735689600000,
+        "pair_id": "ff423cef11d0492f86ecd383c0eb97d2ec78c126d0cdc6afa52d863c6d870ca6",
+        "request_id": "f9f6c3c63ffd4af28486b6a932a63cd504fea6a378dbb28cdb84b7af955c4a35",
+        "reference_end_exclusive_ms": 1733097600000,
+        "band_start_ms": 1733097600000,
+        "band_end_exclusive_ms": 1735689600000
+      },
+      {
+        "start_ms": 1736899200000,
+        "pair_id": "ebf82808300d8aed5c72c95ebbe95eb375b827dd6b237762bbe17450ac1b33da",
+        "request_id": "7b26ad52e2619dcc5de9f9cfa3514b43d26aed31adf36db46521c86e63858143",
+        "reference_end_exclusive_ms": 1734307200000,
+        "band_start_ms": 1734307200000,
+        "band_end_exclusive_ms": 1736899200000
+      }
+    ],
+    "policy": "OOF monthly within train; final pair frozen outside",
+    "plan_id": "6f2a2924a72df5237a06c7168a65036fdbed862a5a58183073da94c3252f4b6c"
+  }
+}

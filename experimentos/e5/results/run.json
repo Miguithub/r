@@ -1,0 +1,53 @@
+{
+  "id": "fad16cdb24c59256",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "threadpoolctl": "3.8.0",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 25122026,
+  "engine_sha256": "4c0362df3c1b291ff62474ae4119215a462bd81aa2a25d9defa51165d475150e",
+  "source": "BTCUSDT-1s-merged-2023-04-to-2026-10.parquet",
+  "sha256": "b7a6a9c94c1a2a87a98a1db58e10e3b1c929e8f7057b6e21d7e9b9f7f5823be7",
+  "inputs_sha256": "fac7e28464eef1b71bd4887c28db676763202292022fb796a9f302c4f6bfa87e",
+  "source_rows": 113184000,
+  "market_rows": 73567800,
+  "prefix_end_utc_inclusive": "2025-07-30 11:30:00+00:00",
+  "evaluation_start_utc": "2025-04-16 06:30:00+00:00",
+  "evaluation_end_utc": "2025-07-30 11:00:00+00:00",
+  "classes": [
+    "down",
+    "up"
+  ],
+  "levels": null,
+  "reserved_splits_opened": [],
+  "steps": [
+    "Baseline · individual features + II",
+    "1 Regime specialists",
+    "2 Order flow and price divergence",
+    "3 Cross-scale agreement",
+    "4 Ensemble",
+    "5 Adaptive threshold"
+  ],
+  "checks": [
+    "timestamps",
+    "05 close prices",
+    "label maturity and embargo",
+    "invariance to future data",
+    "scikit-learn metrics",
+    "ensemble weights"
+  ],
+  "files": {
+    "metrics.csv": "ef790205d0d5e03d76088a37f27d07dcaed2d6ec6e80fdbdcfe3d66f8f5b1a4f",
+    "blocks.csv": "df6d451c4f16e96d10062cd560fcc29ca1ea3d2d7974567f371b642cd4787b9d",
+    "splits.csv": "88eb60336a566413d385049ad8ef53a93ab549f7109a474bbf04a25fa6a853d9",
+    "adaptation.csv": "b20048eaf9949a194edbd68f17b824b7eda67dc82cbc885e53123ce71489361c",
+    "predictions.parquet": "de7d4d6dae80b449cb9b282dc9e1bd2d1ac65062b2dcc05a78e461ca9387503e",
+    "provenance.json": "5c2687e984699baba9a6319ee3c5b8380f29134fd2d7b20e8c7cf1fc3e3c5ed1"
+  }
+}

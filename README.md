@@ -15,6 +15,7 @@ Research on Bitcoin price direction at 10-, 15-, and 30-minute horizons. The wor
 | Neural E2 (Dec 2026) | 3 classes, 10-minute horizon, test set | Median LSTM: F1 0.349 / BA 0.353 (120 configurations) | Persistence: 0.394 |
 | E3 (Dec 2026) | Binary direction at 600 s, Nov 2026 test set (4,316 cases, 30 days) | Seven families with BA from 0.518 to 0.531. Mixture of experts performs best (F1 0.5305 / BA 0.5306) | Selection and threshold determined using calibration only |
 | [R Coverge](experimentos/r_coverge/README.md) | Binary direction at 10, 15 and 30 minutes, Aug–Oct 2026 walk-forward evaluation | Selected KNN ensembles reached balanced accuracies of 0.5141, 0.4983 and 0.5138, respectively | All six log-loss intervals against the selected controls included zero across the binary and three-class tasks |
+| [E5](experimentos/e5/README.md) | BTCUSDT direction at 10, 15 and 30 minutes, internal walk-forward evaluation from April to July 2025 | The full model scored 54.01%, 53.25% and 52.29% macro F1 | Changes from the baseline were +0.75, +0.31 and −0.29 percentage points. All three paired 95% intervals included zero. |
 
 ```mermaid
 xychart-beta
@@ -93,6 +94,7 @@ The confirmation protocol (600/900/1800 s horizons, binary and 3-class tasks, em
 | `notebooks/r_v1.ipynb` | Multi-horizon E1 |
 | `notebooks/r_converge.ipynb` | Distribution analysis and convergence experiments |
 | [`experimentos/r_coverge/`](experimentos/r_coverge/README.md) | KNN study with 143 individual kernels, combinations of up to five, seven controls and [642 executed notebooks](https://github.com/Miguithub/r/releases/tag/r-coverge-knn-v1) |
+| [`experimentos/e5/`](experimentos/e5/README.md) | Five cumulative model changes, [CPU notebook](experimentos/e5/E5_walk_forward.ipynb), [results](experimentos/e5/results/metrics.csv) and [two English video summaries](experimentos/e5/README.md#video-summaries) |
 | `notebooks/mem_cruzada_v3_2.ipynb` | Four calibrated approaches and cross-memory |
 | `notebooks/variables_MI_v3_1.ipynb` | Mutual information, lagged dependence, and conditional dependence |
 | `notebooks/direccion_complemento.ipynb` | Recurrent, econometric, and historical baselines |
@@ -105,7 +107,7 @@ The confirmation protocol (600/900/1800 s horizons, binary and 3-class tasks, em
 
 ## Reproduction
 
-For the nearest-neighbor study, follow the [R Coverge instructions](experimentos/r_coverge/README.md#reproduction). The steps below cover the earlier experiments.
+For the five-stage direction study, follow the [E5 reproduction guide](experimentos/e5/README.md#reproduction). For the nearest-neighbor study, follow the [R Coverge instructions](experimentos/r_coverge/README.md#reproduction). The steps below cover the earlier experiments.
 
 1. `pip install -r requirements.txt` (use a Colab GPU for PyTorch).
 2. Prepare `BTCUSDT-1s-merged-2023-04-to-2026-10.parquet` with `data_pipeline/BTC_1s_2023_2026.ipynb` and verify the SHA-256 hash.
@@ -116,7 +118,7 @@ For the nearest-neighbor study, follow the [R Coverge instructions](experimentos
 
 | Branch | Contents |
 |---|---|
-| `main` | Data, EDA, E1–E4 experiments, and results |
+| `main` | Data, EDA, E1–E5 experiments, and results |
 | `bs-oct2026` | October 2026 experiments (`r_v2`–`r_v4`): movement vs. direction |
 
 ## Limitations
